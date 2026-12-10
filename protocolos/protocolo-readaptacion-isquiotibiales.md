@@ -1,7 +1,7 @@
 # Protocolo de readaptación de lesiones de isquiotibiales
-### Carlos Cristóbal Fisioterapia · Readaptación Online · Versión 2.0 · diciembre 2026
+### Carlos Cristóbal Fisioterapia · Readaptación Online · Versión 2.1 · diciembre 2026
 
-> **Documento clínico de uso interno.** Basado en una revisión de la literatura en PubMed (108 referencias verificadas, sección 14). Cada decisión del protocolo lleva su **porqué** y su **nivel de evidencia**. Cuando la evidencia no llega, se dice y se marca como criterio clínico.
+> **Documento clínico de uso interno.** Basado en una revisión de la literatura en PubMed (121 referencias verificadas, sección 14). Cada decisión del protocolo lleva su **porqué** y su **nivel de evidencia**. Cuando la evidencia no llega, se dice y se marca como criterio clínico.
 
 ---
 
@@ -23,6 +23,7 @@ Los números entre corchetes, como [11], remiten a la bibliografía de la secci�
 - 3 · Banderas rojas y derivación
 - 4 · Reglas de carga y dolor
 - 5 · Ruta 1: lesión muscular aguda (semana a semana)
+- 5B · Ruta 1-T: lesiones del tendón libre proximal y del tendón conjunto en la inserción
 - 6 · Ruta 2: tendinopatía proximal (semana a semana)
 - 7 · Ruta 3: avulsión proximal (conservador y postquirúrgico)
 - 8 · Progresión de carrera y sprint
@@ -58,9 +59,10 @@ Los números entre corchetes, como [11], remiten a la bibliografía de la secci�
 
 | Ruta | Lesión | Cómo suele llegar | Sección |
 |---|---|---|---|
-| **1** | **Lesión muscular aguda.** Tipo sprint (bíceps femoral) o tipo estiramiento (semimembranoso, más proximal). Incluye las lesiones con afectación del tendón intramuscular o del tendón libre | Dolor súbito en carrera, patada, split o zancada larga | 5 |
+| **1** | **Lesión muscular aguda.** Tipo sprint (bíceps femoral) o tipo estiramiento (semimembranoso, más proximal) | Dolor súbito en carrera, patada, split o zancada larga | 5 |
+| **1-T** | **Lesión del tendón libre proximal o del tendón conjunto** (intratendinosa, rotura del tendón libre, lesión del semimembranoso por estiramiento) | Mecanismo de estiramiento extremo, dolor cerca del isquion. **Los síntomas iniciales pueden ser leves** | 5B |
 | **2** | **Tendinopatía proximal** | Dolor glúteo bajo, de inicio progresivo, que empeora al sentarse, en cuestas y al correr rápido | 6 |
-| **3** | **Avulsión proximal** (parcial o completa) | Flexión forzada de cadera con rodilla extendida, "pop", hematoma extenso, a veces hueco palpable | 7 |
+| **3** | **Avulsión proximal desde el isquion** (parcial o completa) | Flexión forzada de cadera con rodilla extendida, "pop", hematoma extenso, a veces hueco palpable | 7 |
 
 ### 2.2 Clasificaciones de imagen: para qué sirven y para qué no
 
@@ -162,7 +164,9 @@ Se añaden los ejercicios de agilidad y estabilización del tronco de Sherry 200
 
 Las fases son las mismas para todos los pacientes. Lo que cambia es cuánto dura cada una. **Se avanza al cumplir el criterio de paso, no al llegar la fecha.**
 
-| Fase | Leve (3A, BAMIC 1) | Moderada (3B, BAMIC 2) | Tendón libre o intratendinosa (BAMIC "c", grado 3) |
+*Si hay afectación del tendón libre o del tendón conjunto, la columna de la derecha es solo orientativa: usar la Ruta 1-T (sección 5B).*
+
+| Fase | Leve (3A, BAMIC 1) | Moderada (3B, BAMIC 2) | Tendón libre o intratendinosa (BAMIC "c", grado 3) → ver 5B |
 |---|---|---|---|
 | **0 · Protección** | Días 0–2 | Días 0–2 | Días 0–5 |
 | **1 · Activación** | Días 2–5 | Semana 1 | Semanas 1–2 |
@@ -262,6 +266,160 @@ Las fases son las mismas para todos los pacientes. Lo que cambia es cuánto dura
 Ver sección 12. **Por qué es una fase y no un "ya estás":**
 - Más de la mitad de las recaídas ocurren en los primeros 25 días tras volver [47].
 - Medidos en la primera semana tras la vuelta, el dolor a la palpación y los déficits de extensión activa de rodilla y de fuerza a 15° predijeron las recaídas del año siguiente [48]. **[B]**
+
+---
+
+## 5B · Ruta 1-T · Lesiones del tendón libre proximal y del tendón conjunto en la inserción
+
+### 5B.1 Por qué tienen una ruta propia
+
+Lesionar el **tendón** no es lo mismo que lesionar el **músculo**. Lo dicen todas las revisiones de pronóstico:
+- La afectación del tendón libre proximal alarga la vuelta. Es una evidencia **moderada**, la más sólida de todos los hallazgos de resonancia [113].
+- La afectación del tendón proximal y la cercanía a la tuberosidad isquiática se asocian a una recuperación más larga [114].
+- En fútbol profesional, la afectación tendinosa (sobre todo del tendón libre del bíceps femoral) es el hallazgo clave para predecir una baja larga [115]. **[B]**
+
+**Las cifras:**
+
+| Lesión | Vuelta al deporte | Fuente |
+|---|---|---|
+| Lesión con afectación del tendón libre proximal (protocolo L) | **73 días**, frente a 31 sin afectación tendinosa | Askling 2014 [2] |
+| Bíceps femoral, grado 3 con afectación del tendón libre | **56 días**, frente a 24 si se afecta el tendón central | Valle 2022 [30] |
+| Bíceps femoral con disrupción del tendón central (intramuscular) | **72 días** (rango intercuartílico 42–109), frente a 21 sin disrupción | Comin 2013 [112] |
+| Velocistas: lesión del bíceps femoral; afectar al tendón libre y estar cerca del isquion alargó la vuelta | Mediana de 16 semanas para volver al nivel previo (rango 6–50) | Askling 2007 [109] |
+| Atletismo de élite, lesiones intratendinosas 2c y 3c (enfoque británico) | **34 ± 7 días** (2c) y **48 ± 17 días** (3c); **0 recaídas** en las lesiones "c" | Pollock 2022 [103] |
+| **Bailarines: lesión tipo estiramiento del tendón libre del semimembranoso** | **Mediana de 50 semanas** (30–76) | Askling 2007 [110] |
+| **Otros deportes, lesión tipo estiramiento proximal** (83 % con tendón libre del semimembranoso) | **Mediana de 31 semanas** (9–104); el **47 % abandonó** su deporte | Askling 2008 [111] |
+
+Todo son cohortes y series de casos **[B]**. No hay ensayos que comparen tratamientos en estas lesiones concretas.
+
+### 5B.2 El espectro: no todas las lesiones tendinosas son iguales
+
+| Tipo | Qué es | Pronóstico | Ruta |
+|---|---|---|---|
+| **T1 · Lesión intratendinosa con continuidad**, tipo sprint | El tendón libre o conjunto del bíceps femoral (o el central) está lesionado pero continuo. BAMIC 2c–3c | **5–10 semanas** | Conservador, apartado 5B.4 (columna T1) |
+| **T1-bis · Lesión "bunny tail"** | Edema ovalado alrededor del extremo distal del tendón proximal del bíceps femoral, con continuidad conservada | Vuelta a los 26 ± 6 días, sin recaídas en 8 futbolistas profesionales [121] | Como T1, en la parte rápida del rango **[B]**, pero es una serie muy pequeña |
+| **T2 · Lesión tipo estiramiento del tendón libre del semimembranoso** | Flexión extrema de cadera con rodilla extendida (patada alta, split, baile, entrada deslizando) | **Meses**: mediana de 31–50 semanas [110, 111] | Conservador largo, apartado 5B.4 (columna T2). Revalorar a las 6–8 semanas |
+| **T3 · Rotura completa del tendón libre** | Rotura de todo el grosor en la zona del tendón libre, **quedando un resto en la inserción** (en resonancia, signo del "helado caído" negativo) | Si se opera en deportistas, el mejor pronóstico de todo el complejo proximal [116] | **Valoración quirúrgica precoz** (apartado 5B.3) |
+| **T4 · Avulsión de la inserción** | Arrancamiento del tendón conjunto, del semimembranoso o de ambos **desde el isquion** (huella vacía, signo del "helado caído" positivo) | Ver sección 7 | Sección 7 |
+
+### 5B.3 ¿Cuándo pensar en cirugía?
+
+| Dato | Fuente | Nivel |
+|---|---|---|
+| Consenso: cirugía si hay **separación entre los extremos del tendón** (87 %), **pérdida de tensión** (71 %) o **lesión del tendón libre con limitación funcional que no mejora** con tratamiento conservador (72 %) | London Consensus, parte 2 [23] | **[B]** |
+| Opinión de expertos en una revisión sistemática: en un deportista **profesional**, la avulsión aislada de un tendón proximal con **retracción clara** se opera, sea el tendón que sea. Idealmente se diagnostica **en las 3 primeras semanas** | Jokela 2022 [117] (texto completo) | **[C]** (opinión de expertos) |
+| Reparación precoz (<6 semanas) frente a tardía: satisfacción **95 % frente a 77 %**; vuelta al mismo nivel **92 % frente a 85 %**; vuelta en **4,5 frente a 5,6 meses**; menos complicaciones | Jokela 2022 [117] | **[B]** (series de casos agrupadas) |
+| El umbral de **2 cm de retracción** se usa a menudo, pero **ningún estudio lo ha relacionado con los resultados** | Jokela 2022 [117] | — |
+| En 64 deportistas profesionales operados, el **78 %** volvió a su nivel a los **6,2 meses**. Las lesiones **aisladas del semimembranoso** (HR 3,86) y las **roturas del tendón libre** (HR 5,18) volvieron mejor que las avulsiones completas | Lefèvre 2024 [116] (texto completo) | **[B]** |
+| Roturas parciales operadas (la mayoría tras fracasar el tratamiento conservador): 41 de 48 volvieron a su nivel en una media de **5 meses** | Lempainen 2006 [118] | **[B]** |
+| Si el tratamiento conservador de una lesión parcial fracasa, se suele operar a partir de los **6 meses** | Jokela 2022 [117] | **[C]** |
+| En pacientes de 30 a 70 años con avulsión de ≥2 tendones, **no operar no fue peor** que operar (ensayo PHACT) | [69] | **[A]**, pero no incluye deportistas jóvenes de alto nivel |
+
+**Qué hacemos nosotros:**
+- **Toda sospecha de lesión tendinosa proximal se confirma con resonancia** (o ecografía experta si no hay acceso). La exploración online no distingue T1, T2, T3 y T4.
+- **T3, o T4 con retracción, en deportista joven de alta demanda:** valoración por traumatología **en la primera o segunda semana**. Si se opera, que sea pronto [117].
+- **T1 y T2 con continuidad:** tratamiento conservador. Si a las **6–8 semanas** no hay progreso o aparece pérdida de tensión, se repite la resonancia y se valora la cirugía [23].
+- **Lesiones parciales que no mejoran:** derivar entre los **3 y 6 meses** [117, 118].
+
+### 5B.4 Rehabilitación conservadora (T1 y T2)
+
+**La lógica: en qué se diferencia de la lesión muscular y por qué**
+
+| Principio | Por qué |
+|---|---|
+| **Misma estructura de fases que la Ruta 1, pero más lenta y con puertas más estrictas** | El enfoque británico, que adapta la rehabilitación a la clase de lesión y es más lento en las lesiones "c", obtuvo plazos razonables y **0 recaídas** en lesiones intratendinosas [103, 102] **[B]** |
+| **El trabajo en longitud larga se introduce más tarde**: solo cuando el isométrico en rango largo (rodilla a 30°) sea indoloro y el dolor a la palpación esté claramente bajando | El consenso pide evitar al principio cargas y velocidades de estiramiento altas [24]. En estas lesiones el tendón es el tejido dañado **[B/C]** |
+| **Carga isométrica e isotónica pesada y lenta** desde el principio | El tendón se adapta a la carga mecánica. Se usan las dosis del protocolo de tendinopatía de Rich (5 × 30–45 s; después 4–5 × 6–8 lento) [58] **[C]** (extrapolación de tendinopatía) |
+| **En lesiones en la inserción, la flexión de cadera con carga se progresa de forma gradual** | La flexión de cadera tensa y comprime el tendón proximal contra el isquion [54]. En cadáver, la separación de una reparación proximal casi se duplica de 0° a 90° de flexión de cadera [76] **[C]** |
+| **El Nordic entra tarde** y asistido | Alta carga excéntrica en longitud larga. Nunca antes de tolerar curl sentado pesado sin dolor **[C]** |
+| **Sprint máximo con más escalones** y seguimiento **más largo** tras el alta | Las lesiones intratendinosas tienen más tiempo de baja y en algunos estudios más recaídas [26, 103] **[B]** |
+| **Síntomas iniciales leves no significan lesión leve** | En bailarines con lesión del tendón libre del semimembranoso, los síntomas agudos fueron relativamente leves y la vuelta tardó una mediana de 50 semanas [110]. **El mecanismo (estiramiento extremo) y la palpación cerca del isquion son las pistas** [109–111] **[B]** |
+
+**Calendario orientativo (se avanza por criterios)**
+
+| Fase | T1 · Intratendinosa por sprint | T2 · Tendón libre del semimembranoso por estiramiento |
+|---|---|---|
+| **0 · Protección** | Días 0–5 | Semanas 0–1 |
+| **1 · Isométricos** | Semanas 1–2 | Semanas 1–4 |
+| **2 · Fuerza en rango corto y medio** | Semanas 2–4 | Semanas 4–10 |
+| **3 · Longitud larga, fuerza máxima, carrera** | Semanas 4–7 | Semanas 10–20 |
+| **4 · Sprint y vuelta al deporte** | Semanas 6–10 | Desde la semana ~20 (mediana publicada: 31–50 semanas [110, 111]) |
+| **5 · Post-alta** | 8–12 semanas | 12 semanas |
+
+### FASE 0 · Protección
+- Igual que en la Ruta 1 (Fase 0), con dos añadidos para las lesiones cercanas a la inserción:
+  - **Evitar estar sentado mucho rato** (cojín, pausas cada 30–40 min).
+  - **Nada de estiramientos ni de flexión de cadera con la rodilla extendida.**
+  - Por qué: así se hizo en las primeras 3 semanas del protocolo PHACT [70] **[A]**, y la compresión del tendón proximal contra el isquion aumenta con la flexión de cadera [54].
+- **Pedir resonancia** si no se tiene.
+
+### FASE 1 · Isométricos
+| Ejercicio | Dosis | Por qué |
+|---|---|---|
+| Isométrico de isquios a **90° y 60° de rodilla** con la cadera neutra (rango corto) | 5 × 30–45 s, esfuerzo creciente hasta ~70 % percibido; 1–2 veces al día | Dosis de carga tendinosa del protocolo de Rich [58] **[C]**. Se empieza en rango corto porque tensa menos el tendón proximal **[C]** |
+| Puente isométrico a dos piernas (rodillas a 90°) | 5 × 30 s | Rich [58] **[C]** |
+| Tronco, glúteo y cuádriceps (como en la Ruta 1, Fase 1) | Ver Ruta 1 | Cadena cinética [24] **[B]** |
+| Bicicleta con el sillín alto (menos flexión de cadera) | 10–20 min | Cardio con poca compresión **[C]** |
+
+**Criterio para pasar a la Fase 2:**
+- [ ] Marcha normal y sentarse 30 min con dolor ≤2/10.
+- [ ] Isométrico a 90° y 60° sin dolor.
+- [ ] Dolor a la palpación bajando respecto a la semana anterior (anotar en cm y en puntos de 0 a 10) [41].
+
+### FASE 2 · Fuerza en rango corto y medio
+| Ejercicio | Dosis | Por qué |
+|---|---|---|
+| Curl femoral en prono (rango 90° → 30° de rodilla) | 3 × 12 → **4–5 × 6–8**, tempo 2 s subida y 3 s bajada | Silder [5] y Rich [58] **[B/C]** |
+| Extensión de cadera en prono; hip thrust | 3 × 10–12 → 4 × 6–8 | Carga del bíceps femoral cabeza larga y del glúteo con poca flexión de cadera [81, 84] **[B]** |
+| Puente a una pierna; walk-outs cortos | 3 × 10 | Silder [5] **[B]** |
+| Isométrico en **rango largo** (rodilla a 30° y luego a 15°) | 5 × 30 s | Prepara la entrada a la longitud larga. Es la "puerta" de la Fase 3 **[C]** |
+| Carrera: progresión de Silder, **niveles 1–6** (75 %) cuando el trote sea simétrico | Sección 8 | Silder [5] **[B]** |
+
+**Criterio para pasar a la Fase 3:**
+- [ ] Isométrico a 30° y 15° de rodilla sin dolor.
+- [ ] Curl en prono 4 × 6–8 con carga moderada, sin dolor >3/10 y sin empeorar a las 24 h.
+- [ ] Correr sin dolor a más del 70 % de la velocidad máxima percibida [11].
+- [ ] Dolor a la palpación ≤2/10.
+
+### FASE 3 · Longitud larga, fuerza máxima y carrera
+| Ejercicio | Dosis | Por qué |
+|---|---|---|
+| **Extender, Diver y Glider de Askling**, empezando con rango reducido | Ver Ruta 1 (dosis ⚠ pendiente de verificar) | Protocolo L: también acortó la vuelta en lesiones con tendón libre (73 frente a 116 días con el protocolo convencional) [2] **[A/B]** |
+| **Curl sentado** | 5 × 10 al 70 % → 4 × 5–6 al 80–85 % | Hipertrofia en longitud larga [86] **[B/C]** |
+| **Peso muerto rumano**, aumentando la flexión de cadera de forma gradual | 3 × 8 → 4 × 5 | Carga en longitud larga con progresión controlada de la compresión proximal [54, 58] **[C]** |
+| **Nordic asistido**, solo cuando el curl sentado pesado sea indoloro; después, la progresión de Silder | 2 × 5 → 3 × 9–12, solo bajada | Silder [5]. Entrada más tardía que en la Ruta 1 **[C]** |
+| Foot catches, trineo, aceleraciones | Como en la Ruta 1, Fase 3 | [5, 9, 100] **[B]** |
+| Carrera: **niveles 7–12** (95 %) | Sección 8 | [5] **[B]** |
+
+**Criterio para pasar a la Fase 4:**
+- [ ] Ejercicios de Askling en rango completo, sin dolor ni inseguridad.
+- [ ] Nordic nivel 3 sin dolor.
+- [ ] Nivel 12 de carrera sin dolor.
+- [ ] Sin dolor a la palpación.
+
+### FASE 4 · Sprint y vuelta al deporte
+- Igual que en la Ruta 1, con **2 sesiones extra de sprint al 100 % sin reacción** antes del alta.
+- Batería de alta completa (sección 11). Para este tipo de lesión, el **H-test sin inseguridad** es especialmente importante: los estudios que lo usaron tuvieron las recaídas más bajas [19] **[B]**.
+
+### FASE 5 · Post-alta
+- **8–12 semanas** de seguimiento, con revisiones semanales el primer mes y quincenales después.
+- Nordic de mantenimiento y sprint semanal (sección 12).
+
+### 5B.5 Después de la cirugía (T3 y T4)
+
+**Manda el protocolo del cirujano.** Como referencia publicada:
+
+| Semanas | Lefèvre 2024 (64 deportistas profesionales) [116] | PHARRLAP (ensayo aleatorizado) [74] |
+|---|---|---|
+| 0–1 | Órtesis articulada que bloquea la extensión de rodilla | Grupo acelerado: **sin órtesis**, carga completa según tolerancia |
+| 1–6 | Isométricos de cuádriceps e isquios con la rodilla a **30–45°** | — |
+| 6 | Cuádriceps dinámico en cadena cerrada; isquios activos asistidos | — |
+| 12–16 | Caminar rápido y trote suave; fuerza isocinética y después excéntrica | — |
+| 16–32 | Vuelta al deporte (media de 6,2 meses; 78 % al mismo nivel) | Mismos resultados en fuerza y salto que con 6 semanas de órtesis, y **menos dolor** |
+
+**Otras referencias de plazos:**
+- Reconstrucción del semimembranoso en un futbolista de la Premier League: entrenamiento con el equipo a las **18 semanas** [120] (caso único, **[C]**).
+- Reparación de tendones centrales: vuelta completa a los **2,5–4 meses** en 8 deportistas [119] **[B]**.
 
 ---
 
@@ -627,6 +785,22 @@ Todos los criterios son obligatorios. Cada uno lleva su porqué:
 107. Dubois B, Esculier JF. PEACE & LOVE. *Br J Sports Med* 2020. [10.1136/bjsports-2019-101253](https://doi.org/10.1136/bjsports-2019-101253)
 108. Cadellans-Arróniz A et al. *BMJ Open Sport Exerc Med* 2026. [10.1136/bmjsem-2025-003110](https://doi.org/10.1136/bmjsem-2025-003110) (R)
 
+**Lesiones del tendón libre proximal y del tendón conjunto**
+
+109. Askling CM et al. Velocistas. *Am J Sports Med* 2007;35:197-206. [10.1177/0363546506294679](https://doi.org/10.1177/0363546506294679) (R)
+110. Askling CM et al. Bailarines. *Am J Sports Med* 2007;35:1716-24. [10.1177/0363546507303563](https://doi.org/10.1177/0363546507303563) (R)
+111. Askling CM et al. Lesiones tipo estiramiento en distintos deportes. *Am J Sports Med* 2008;36:1799-804. [10.1177/0363546508315892](https://doi.org/10.1177/0363546508315892) (R)
+112. Comin J et al. Tendón central. *Am J Sports Med* 2013;41:111-5. [10.1177/0363546512463679](https://doi.org/10.1177/0363546512463679) (R)
+113. Reurink G et al. Resonancia y pronóstico (revisión sistemática). *Sports Med* 2015;45:133-46. [10.1007/s40279-014-0243-1](https://doi.org/10.1007/s40279-014-0243-1) (R)
+114. Fournier-Farley C et al. Determinantes de la vuelta al juego (revisión sistemática). *Am J Sports Med* 2016;44:2166-72. [10.1177/0363546515617472](https://doi.org/10.1177/0363546515617472) (R)
+115. Faiella E et al. Resonancia en futbolistas profesionales (revisión sistemática). *AJR Am J Roentgenol* 2026;226:e2533710. [10.2214/AJR.25.33710](https://doi.org/10.2214/AJR.25.33710) (R)
+116. Lefèvre N et al. Cirugía en deportistas profesionales. *Am J Sports Med* 2024;52:1005-13. [10.1177/03635465231225486](https://doi.org/10.1177/03635465231225486) (TC)
+117. Jokela A et al. Cirugía de roturas tendinosas (revisión sistemática). *Ann Med* 2022;54:978-88. [10.1080/07853890.2022.2059560](https://doi.org/10.1080/07853890.2022.2059560) (TC)
+118. Lempainen L et al. Roturas parciales proximales operadas. *Br J Sports Med* 2006;40:688-91. [10.1136/bjsm.2006.028191](https://doi.org/10.1136/bjsm.2006.028191) (R)
+119. Lempainen L et al. Cirugía de tendón central. *Orthop J Sports Med* 2018;6:2325967118755992. [10.1177/2325967118755992](https://doi.org/10.1177/2325967118755992) (R)
+120. Taberner M et al. Reconstrucción del semimembranoso en un futbolista profesional. *BMJ Open Sport Exerc Med* 2020;6:e000898. [10.1136/bmjsem-2020-000898](https://doi.org/10.1136/bmjsem-2020-000898) (R)
+121. Corsini A et al. Lesión "bunny tail". *Orthop J Sports Med* 2026;14:23259671261427748. [10.1177/23259671261427748](https://doi.org/10.1177/23259671261427748) (R)
+
 ---
 
 ## 15 · Límites y puntos pendientes de verificar
@@ -638,7 +812,8 @@ Todos los criterios son obligatorios. Cada uno lleva su porqué:
 5. **Población de los estudios:** casi todos los ensayos de lesión muscular son en **deportistas varones jóvenes**, muchos profesionales. En mujeres, veteranos y amateurs los plazos pueden ser distintos.
 6. **Dosis de fuerza:** no hay ensayos que comparen series, repeticiones o porcentajes en isquios lesionados. Las cifras de la fase 3 salen de estudios en personas sanas [86] y de recomendaciones generales [104], y van marcadas como **[C]**.
 7. **El Nordic como prevención de recaídas tras rehabilitación** no tiene todavía un ECA publicado (el ensayo SHARP está en marcha). La recomendación se basa en Petersen [92], que incluyó a jugadores con lesión previa.
-8. **Online no hay palpación profesional, ecografía ni dinamometría.** Los tests de la sección 10 son aproximaciones. Ante dudas, valoración presencial en ZOI.
+8. **Lesiones del tendón libre y del tendón conjunto (sección 5B):** no hay ensayos que comparen tratamientos. El calendario y los criterios de esa ruta combinan cohortes de élite [103, 109–111], el principio del consenso de evitar al inicio el estiramiento [24] y dosis extrapoladas de la tendinopatía [58]. El texto completo del enfoque británico por clases de lesión (Macdonald 2019 [102]) no se ha podido leer: solo su resumen y sus resultados [103].
+9. **Online no hay palpación profesional, ecografía ni dinamometría.** Los tests de la sección 10 son aproximaciones. Ante dudas, valoración presencial en ZOI.
 
 ---
 
@@ -682,4 +857,4 @@ En todos ellos la técnica cambia la carga que recibe el isquio.
 
 ---
 
-*Versión 2.0 · Revisión de la literatura en PubMed, 10/12/2026 · Revisar y validar clínicamente antes de aplicar.*
+*Versión 2.1 · Revisión de la literatura en PubMed, 10/12/2026 · Revisar y validar clínicamente antes de aplicar.*
