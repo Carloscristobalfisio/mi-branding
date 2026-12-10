@@ -1,356 +1,685 @@
-# Protocolo de readaptación · Lesiones de isquiotibiales
-### Carlos Cristóbal Fisioterapia · Readaptación Online · Versión 1.0 (diciembre 2026)
+# Protocolo de readaptación de lesiones de isquiotibiales
+### Carlos Cristóbal Fisioterapia · Readaptación Online · Versión 2.0 · diciembre 2026
 
-> Uso interno. Protocolo **por criterios, con ventanas de semanas orientativas**, para los cinco tipos de lesión de isquiotibiales que llegan a consulta. Cada fase indica carga, ejercicios, running y criterio de paso.
->
-> **Qué es y qué no es:** una síntesis de la mejor evidencia disponible (tabla en la sección 1) más prescripción clínica propia donde la evidencia no llega. Lo primero lleva cita; lo segundo está marcado como **[criterio clínico]**. Revísalo y ajústalo a tu práctica antes de aplicarlo.
+> **Documento clínico de uso interno.** Basado en una revisión de la literatura en PubMed (108 referencias verificadas, sección 14). Cada decisión del protocolo lleva su **porqué** y su **nivel de evidencia**. Cuando la evidencia no llega, se dice y se marca como criterio clínico.
 
 ---
 
-## 0 · Cómo se usa
+## Cómo leer este documento
 
-1. **Clasifica** la lesión (sección 2). El tipo decide la ruta y los plazos.
-2. **Descarta banderas rojas** (sección 2.2) antes de empezar.
-3. **Mide el punto de partida** con los tests de campo (sección 4).
-4. **Avanza por criterios, no por calendario.** Las semanas son una ventana esperable; si el criterio no se cumple, no se pasa de fase.
-5. **Aplica la regla de dolor y de las 24 h** (sección 3) en todas las fases.
-6. **Alta** solo con la batería completa de la sección 9.
+**Niveles de evidencia que verás en cada decisión**
+
+| Etiqueta | Qué significa |
+|---|---|
+| **[A]** | Ensayo clínico aleatorizado (ECA) o metaanálisis con resultado consistente |
+| **[B]** | ECA pequeño, estudio de cohortes, o consenso internacional de expertos (Delphi) |
+| **[C]** | Criterio clínico: extrapolación razonable de otra población o de la fisiología, sin estudio directo |
+
+Los números entre corchetes, como [11], remiten a la bibliografía de la sección 14, que incluye el DOI de cada artículo.
+
+**Estructura**
+- 1 · Las 10 ideas que sostienen el protocolo
+- 2 · Clasificar la lesión y estimar plazos con honestidad
+- 3 · Banderas rojas y derivación
+- 4 · Reglas de carga y dolor
+- 5 · Ruta 1: lesión muscular aguda (semana a semana)
+- 6 · Ruta 2: tendinopatía proximal (semana a semana)
+- 7 · Ruta 3: avulsión proximal (conservador y postquirúrgico)
+- 8 · Progresión de carrera y sprint
+- 9 · Catálogo de ejercicios: por qué cada uno
+- 10 · Tests para pacientes online y en clínica
+- 11 · Criterios de alta (vuelta al deporte)
+- 12 · Después del alta: prevención de recaídas
+- 13 · Lo que NO hacemos y por qué
+- 14 · Bibliografía
+- 15 · Límites y puntos pendientes de verificar
+- 16 · Aplicación en Harbiz (Método Genux)
 
 ---
 
-## 1 · Qué dice la evidencia (y cuánta confianza merece)
+## 1 · Las 10 ideas que sostienen el protocolo
 
-| Hallazgo | Fuente | Calidad |
+1. **Empezar a cargar pronto.** Empezar la rehabilitación a los 2 días de una lesión muscular acortó la vuelta frente a esperar 9 días, sin más recaídas [6, 7]. **[A]**
+2. **Cargar en longitud larga acorta la vuelta.** Con los ejercicios del protocolo de Askling, que trabajan el músculo alargado, la vuelta bajó de 51 a 28 días en futbolistas de élite y de 86 a 49 días en velocistas [1, 2]. En un metaanálisis, la probabilidad de haber vuelto en cada momento del seguimiento fue unas 3 veces mayor con este tipo de ejercicio (HR 3,22), aunque no redujo las recaídas [15]. **[A]**
+3. **Adelantar esos ejercicios al día 1 no acelera más.** Es seguro, pero no reduce el tiempo de vuelta ni las recaídas frente a introducirlos cuando el paciente ya corre al 70 % [11]. **[A]**
+4. **Algo de dolor durante el ejercicio de fuerza es aceptable.** Entrenar "con umbral de dolor" en lugar de "sin dolor" no retrasó la vuelta. Además, el músculo recuperó un 15 % más de fuerza y unos fascículos 0,9 cm más largos [8]. Para el sprint, en cambio, el consenso exige que no haya dolor (85,5 % de acuerdo) [24]. **[A/B]**
+5. **Progresar por criterios, no por fechas.** Lo dice el consenso internacional de Londres (73–93 % de acuerdo) y lo hacen todos los ensayos de calidad [5, 11, 24]. **[B]**
+6. **La resonancia no decide el alta.** En la vuelta al deporte, ningún paciente tenía la resonancia normalizada aunque la fuerza y la función ya fueran normales [5]. El grado de la imagen explica solo un 8–16 % del tiempo de baja [31, 32]. **[A/B]**
+7. **El sprint no se sustituye con ejercicios de gimnasio.** Al correr rápido, el bíceps femoral se activa por encima del 100 % de su contracción máxima voluntaria [84]. Ningún ejercicio aislado pasa del ~60 % de esa activación [85]. **[B]**
+8. **Hace falta un ejercicio dominante de rodilla y otro de cadera.** El Nordic carga sobre todo el semitendinoso. La extensión de cadera y el curl sentado reparten la carga hacia el bíceps femoral cabeza larga, que es el que más se lesiona [81–83, 86]. **[B]**
+9. **Las recaídas llegan pronto.** Más de la mitad ocurren en los primeros 25 días tras volver y en el mismo sitio [47]. El seguimiento tiene que ser estrecho ese primer mes. **[B]**
+10. **El Nordic previene, y protege más a quien ya se lesionó.** Los programas con Nordic reducen las lesiones a la mitad (RR 0,49) [91]. En jugadores con lesión previa, las recaídas pasaron de 45,8 a 7,1 por cada 100 jugadores por temporada [92]. **[A]**
+
+---
+
+## 2 · Clasificar la lesión y estimar plazos con honestidad
+
+### 2.1 Las tres rutas
+
+| Ruta | Lesión | Cómo suele llegar | Sección |
+|---|---|---|---|
+| **1** | **Lesión muscular aguda.** Tipo sprint (bíceps femoral) o tipo estiramiento (semimembranoso, más proximal). Incluye las lesiones con afectación del tendón intramuscular o del tendón libre | Dolor súbito en carrera, patada, split o zancada larga | 5 |
+| **2** | **Tendinopatía proximal** | Dolor glúteo bajo, de inicio progresivo, que empeora al sentarse, en cuestas y al correr rápido | 6 |
+| **3** | **Avulsión proximal** (parcial o completa) | Flexión forzada de cadera con rodilla extendida, "pop", hematoma extenso, a veces hueco palpable | 7 |
+
+### 2.2 Clasificaciones de imagen: para qué sirven y para qué no
+
+- **BAMIC** es la clasificación más usada: la elige el 58 % de los expertos [22]. Gradúa de 0 a 4 y añade una letra según el tejido afectado:
+  - **a**: fascia del músculo.
+  - **b**: unión músculo-tendón.
+  - **c**: dentro del tendón [25].
+- **Munich** separa los trastornos funcionales de las roturas estructurales [27].
+- **Barcelona (MLG-R)** describe el mecanismo, la localización, el grado y el número de recaídas [29].
+
+**Por qué no basamos los plazos solo en la imagen:**
+- El grado explica un **7,6–11,9 %** del tiempo de vuelta en la cohorte más grande (n=176). Los propios autores concluyen que ningún sistema lo predice [31].
+- En otra serie, la correlación del grado BAMIC con la vuelta fue **r = 0,32** (débil) [32].
+- La valoración clínica explica más (29 %), y añadir la resonancia aporta un 2,8 % adicional [35]. **[B]**
+
+**Hallazgos de imagen que sí importan:**
+- **Tendón libre proximal afectado:** la vuelta se alarga de forma muy clara.
+  - 73 frente a 31 días con el protocolo de Askling [2].
+  - 56 frente a 24 días en la clasificación de Barcelona [30]. **[B]**
+- **Lesión intratendinosa ("c"):** más tiempo de baja. En atletas británicos, una lesión 2c tardó 34 ± 7 días y una 3c, 48 ± 17 días [103].
+  - Sobre si recae más hay datos contradictorios: Pollock encontró más recaídas [26]; la cohorte prospectiva más grande, no (20 % frente a 20 %) [34]. **[B]**
+
+### 2.3 Estimar el plazo en dos tiempos (así se lo explicamos al paciente)
+
+**Por qué en dos tiempos:** la valoración del primer día explica el 50 % de la variación del tiempo de vuelta, con un margen de ±19 días. Si se repite al **día 7**, la precisión sube mucho [36]. **[B]**
+- Ese estudio tenía muchas variables para pocos pacientes, así que su cifra exacta (97 %) puede estar inflada.
+- El mensaje sí es sólido: **la estimación de la primera semana es mucho mejor que la del primer día**.
+
+**Día 1: horquilla amplia.** Se usan como referencia las **medianas de baja en fútbol profesional** según la clasificación de Munich [28]. **[B]**
+
+| Tipo (Munich) | Mediana de días | Rango intercuartílico (50 % central) |
 |---|---|---|
-| Un protocolo basado en ejercicios de **lengthening** (L-protocol) acorta el retorno frente a ejercicios convencionales: **28 vs 51 días** en fútbol de élite (n=75) y **49 vs 86 días** en velocistas y saltadores (n=56). Las pocas recidivas registradas a 12 meses (1 y 2) fueron todas en el grupo convencional. | Askling 2013 [10.1136/bjsports-2013-092165](https://doi.org/10.1136/bjsports-2013-092165); Askling 2014 [10.1136/bjsports-2013-093214](https://doi.org/10.1136/bjsports-2013-093214) | 2 ECA, deportistas de élite |
-| Lesiones tipo **estiramiento** tardan más que las de **sprint** (L: 43 vs 23 días). Si el **tendón libre proximal** está implicado: **73 vs 31 días** (L-protocol). | Askling 2013 y 2014 (mismos) | ECA, análisis secundario |
-| Lesiones **intratendinosas ("c" en BAMIC)** y grado 3 tardan más y **recidivan más**. | Pollock 2016 [10.1136/bjsports-2015-094657](https://doi.org/10.1136/bjsports-2015-094657) | Cohorte retrospectiva (n=65 lesiones) |
-| BAMIC correlaciona de forma **débil** con el retorno (r=0,32): sirve como orientación, no como calendario. | Tears 2022 [10.1016/j.ptsp.2022.08.002](https://doi.org/10.1016/j.ptsp.2022.08.002) | Cohorte pequeña (n=39) |
-| Dos programas (agilidad + estabilidad de tronco vs. carrera progresiva + excéntricos) dieron resultados **similares**; a la vuelta al deporte la lesión **no estaba resuelta en RM** pese a fuerza y función normales. | Silder 2013 [10.2519/jospt.2013.4452](https://doi.org/10.2519/jospt.2013.4452) | ECA doble ciego (n=29) |
-| Consenso internacional (Londres): criterios de progresión, running/sprint y retorno al deporte con 73–100 % de acuerdo. Benchmarks de fuerza (66 %) y flexibilidad (40 %) **sin consenso fuerte**. | Paton 2023 [10.1136/bjsports-2021-105384](https://doi.org/10.1136/bjsports-2021-105384) | Delphi, expertos |
-| Clasificación: BAMIC es la más usada (58 %). Se recomienda integrar músculo concreto, mecanismo, demanda deportiva, criterios funcionales y PROMs. | Paton 2023 [10.1136/bjsports-2021-105371](https://doi.org/10.1136/bjsports-2021-105371) | Delphi |
-| Criterios de retorno en fútbol profesional: cinco dominios (rendimiento funcional, fuerza, flexibilidad, dolor, confianza). El más valorado: **capacidad de sprint**. | Zambaldi 2017 [10.1136/bjsports-2016-097131](https://doi.org/10.1136/bjsports-2016-097131) | Delphi (n=20) |
-| Revisión de 75 estudios: la cirugía da mejores resultados en **rotura proximal** (avulsión); las lesiones **musculares** se manejan sin cirugía con fisioterapia (excéntricos, agilidad y estabilidad de tronco). PRP: resultados inconsistentes. | Rudisill 2021 [10.1177/23259671211053833](https://doi.org/10.1177/23259671211053833) | Revisión sistemática (nivel 4) |
-| Metaanálisis de 9 ECA: L-protocol reduce recidivas y acelera el retorno frente al C-protocol. | Abdulridha 2025 [10.1016/j.jbmt.2025.06.030](https://doi.org/10.1016/j.jbmt.2025.06.030) | Metaanálisis (9 ECA, heterogéneo) |
-| El programa de rehabilitación real es **muy heterogéneo** y los criterios de retorno suelen basarse solo en el dolor. Faltan estudios con dosis claras. | Cadellans-Arróniz 2026 [10.1136/bmjsem-2025-003110](https://doi.org/10.1136/bmjsem-2025-003110) | Scoping review |
-| Tras volver al deporte, los lesionados seguían con **menor fuerza horizontal y potencia en sprint** que los no lesionados. Hay que entrenar el sprint específicamente. | Mendiguchia 2014 [10.1055/s-0033-1363192](https://doi.org/10.1055/s-0033-1363192) | Estudio observacional (n=28) |
-| **Tendinopatía proximal:** el abordaje se basa en carga progresiva y control de la compresión. La evidencia de intervenciones es **muy baja** (2 ECA, 10 series de casos). Ondas de choque: mejor que multimodal, con evidencia de nivel muy bajo. | Goom 2016 [10.2519/jospt.2016.5986](https://doi.org/10.2519/jospt.2016.5986); Nasser 2021 [10.26603/001c.21250](https://doi.org/10.26603/001c.21250) | Revisión clínica + RS de baja calidad |
-| **Avulsión parcial proximal refractaria a tratamiento conservador:** la reparación quirúrgica da buenos resultados a medio y largo plazo (retorno al deporte ~11 meses; 91–97 % satisfechos). Se recomienda intentar antes tratamiento conservador. | Arner 2019 [10.1177/0363546519879117](https://doi.org/10.1177/0363546519879117); Rothrauff 2025 [10.1177/03635465251338078](https://doi.org/10.1177/03635465251338078) | Series de casos (nivel 4) |
-| Reparación primaria vs revisión: la revisión multiplica por ~8 el riesgo de nueva rotura. | Lefèvre 2025 [10.1177/03635465251359550](https://doi.org/10.1177/03635465251359550) | Caso-control (nivel 4) |
-| Prevención: el Nordic reduce la incidencia de lesión (RR 0,49). | van Dyk 2019 [10.1136/bjsports-2018-100045](https://doi.org/10.1136/bjsports-2018-100045) | Metaanálisis (15 estudios, 8.459 deportistas) |
+| Trastorno funcional (fatiga, neuromuscular) | 6–7,5 | 4–10 |
+| Rotura parcial menor (3A) | 14 | 9–20 |
+| Rotura parcial moderada (3B) | 30 | 22–48 |
+| (Sub)total o avulsión (4) | 56 | 52–61 |
 
-**Lectura honesta de la evidencia:** hay buena base para (1) cargar de forma progresiva incluyendo ejercicios en rango largo, (2) usar criterios y no solo tiempo, (3) incluir sprint antes del alta y (4) mantener el trabajo excéntrico después. **No hay** ensayos que fijen series, repeticiones o porcentajes exactos por fase: esas cifras son **[criterio clínico]** apoyado en el consenso de Londres y en los protocolos publicados.
+*Estas cifras son de futbolistas profesionales con fisioterapia diaria. En pacientes amateur online cuenta con la parte alta del rango [C].*
 
-Fuente de los datos anteriores: PubMed (resúmenes consultados el 10/12/2026).
+**Señales de plazo largo (avisar al paciente desde el día 1)** [2, 35, 38–40] **[B]:**
+- Lesión de **tipo estiramiento**: casi el doble que la de tipo sprint (43 frente a 23 días) [1].
+- Tardar **más de 1 día** en caminar sin dolor: multiplica por 4 la probabilidad de estar más de 3 semanas de baja [38].
+- Dolor muy intenso al lesionarse, haber tenido que parar en menos de 5 minutos, "pop" o hematoma.
+- Zona dolorosa a la palpación larga, o dolor en la flexión de rodilla resistida a 90°.
+- Sospecha de afectación del tendón libre proximal.
 
----
-
-## 2 · Clasificación y ruta
-
-### 2.1 Tipos de lesión
-
-| Tipo | Quién es | Ventana de retorno orientativa* | Ruta |
-|---|---|---|---|
-| **A · Muscular tipo sprint** | Bíceps femoral, a alta velocidad. Dolor súbito posterior de muslo. BAMIC 0–2 a/b | **2–6 semanas** | Sección 5 |
-| **B · Muscular tipo estiramiento** | Semimembranoso/proximal, en zancada larga, patada, split. Más cerca del origen | **4–10 semanas** (más lenta que A) | Sección 5 con progresión de rango más lenta |
-| **C · Intratendinosa / grado 3** | Afecta tendón libre o tendón central (BAMIC 3 o "c"). Mayor tiempo y recidiva | **10–16+ semanas** | Sección 6 |
-| **D · Tendinopatía proximal** | Dolor glúteo bajo, insidioso, empeora al sentarse y al correr cuesta/rápido | **12–24 semanas** | Sección 7 |
-| **E · Avulsión parcial/completa del origen** | Tirón agudo en flexión forzada, hematoma, a veces "pop" | Conservador: **6 meses a prueba** (parcial). Cirugía: **~11 meses** hasta el deporte | Sección 8 |
-
-\*Rangos **orientativos** basados en Askling 2013/2014, Pollock 2016 y consenso de Londres, y en casos clínicos. La correlación entre el grado de imagen y el retorno es débil (Tears 2022): el criterio es funcional, no la fecha.
-
-### 2.2 Banderas rojas — derivar antes de cargar
-- Sospecha de **avulsión completa** o retracción (déficit marcado de fuerza, hueco palpable, hematoma extenso, incapacidad para caminar): ecografía/RM y traumatología. La cirugía temprana da mejores resultados en rotura proximal completa (Rudisill 2021).
-- Síntomas **neurológicos** (parestesias, debilidad, dolor irradiado por debajo de la rodilla): descartar ciático/lumbar.
-- Dolor nocturno intenso en reposo, fiebre, pérdida de peso no explicada, masa creciente, signos de TVP (pantorrilla caliente, hinchada).
-- **Sin mejoría clara a las 6–8 semanas** con carga bien ejecutada: repetir valoración e imagen.
-- Recidiva múltiple en la misma zona.
-
-### 2.3 Información que pedir al paciente
-Mecanismo, hora y actividad del momento, "pop", hematoma, ¿pudo seguir?, nivel deportivo y calendario, lesiones previas en isquios, cirugía previa, medicación, informe de imagen si existe (BAMIC o Munich).
+**Día 7: revaloración y horquilla definitiva.** Repetir:
+- Dolor y longitud de la zona dolorosa a la palpación.
+- Elevación de pierna recta y extensión activa de rodilla, comparadas con la otra pierna.
+- Dolor en el puente a una pierna.
+- Tolerancia a los isométricos.
 
 ---
 
-## 3 · Reglas universales de carga (se explican al paciente el día 1)
+## 3 · Banderas rojas y derivación
 
-| Regla | Detalle |
-|---|---|
-| **Dolor durante el ejercicio** | Aceptable hasta **3/10** en lesión muscular y **3–4/10** en tendinopatía. Nunca dolor agudo ni "tirón" |
-| **Regla de las 24 h** | A la mañana siguiente, dolor y rigidez en su nivel basal. Si está peor: se baja un escalón de carga, no se para |
-| **Intensidad** | Se prescribe por **RIR** (repeticiones en reserva) o RPE 0–10. Fase de carga alta: RIR 1–3 |
-| **Tempo** | 3-1-3 (excéntrico–pausa–concéntrico) en fuerza; 5 s excéntrico en trabajo de lengthening |
-| **Descanso entre sesiones** | Mínimo 48 h entre sesiones pesadas de isquios; en sprint, 48–72 h |
-| **Una variable cada vez** | Subir volumen, intensidad, rango **o** velocidad. No dos a la vez en la misma semana |
-| **Fatiga** | Los isquios no se entrenan al límite cuando hay fatiga previa (final de sesión, tras sprints) |
-| **Cadena cinética** | Se entrena siempre glúteo, core y cuádriceps; el consenso de Londres da un 95 % de acuerdo al papel de la cadena cinética |
-
----
-
-## 4 · Tests de campo para pacientes online
-
-| Test | Cómo | Para qué |
+| Hallazgo | Por qué | Acción |
 |---|---|---|
-| **Dolor a la palpación** | Autopalpación guiada por vídeo; escala 0–10 | Fase 1 |
-| **Marcha** | Vídeo de perfil, 20 m | Fase 1 |
-| **Single leg bridge (SLB)** | Pie sobre banco/caja, máximo de repeticiones a ritmo de metrónomo (60 bpm) hasta fallo o dolor, ambos lados | Resistencia de fuerza. Meta ≥ 90 % del lado sano |
-| **Peso muerto unilateral controlado** | 5 reps lentas, vídeo | Control, dolor |
-| **Nordic asistido** | Rango alcanzado (grados) y control en vídeo; con goma o sin | Excéntrico |
-| **Isométrico de isquios a 30° y 90° de rodilla** | Con dinamómetro si existe. Si no, tiempo mantenido y dolor | Fuerza máxima |
-| **Slump / elevación de pierna recta** | Autoprueba, comparar | Descartar componente neural |
-| **Sprint** | Vídeo lateral; 20–30 m al 70/80/90/100 % con cronometría de un compañero | Progresión de sprint |
-| **PROMs** | **VISA-H** (tendinopatía) o PHAT; **Hamstring Outcome Score** si lo usas. Registro semanal de dolor y de la "regla 24 h" | Seguimiento |
-
-**Si dispones de dinamómetro isocinético o Nordbord:** pico de fuerza excéntrica y ratio entre lados. Referencia de **trabajo**, no de consenso: asimetría ≤ 10 % **[criterio clínico]**; Londres no fijó benchmarks de fuerza con consenso fuerte (66 %).
+| Sospecha de **avulsión proximal**: "pop", hematoma extenso, hueco palpable, gran pérdida de fuerza, no puede caminar | El consenso de Londres indica cirugía si hay separación del tendón (87 % de acuerdo), pérdida de tensión (71 %) o fragmento óseo desplazado (73 %) [23]. Si se opera, mejor pronto: el riesgo de reintervención es menor si se opera antes de unos 30 días [75] | **Ecografía o resonancia y valoración por traumatología en la primera semana.** Ver sección 7 |
+| Parestesias, pérdida de fuerza en el pie, dolor que baja de la rodilla | Posible afectación del nervio ciático o de origen lumbar | Exploración neurológica y derivación médica |
+| Pantorrilla caliente, hinchada y dolorosa | Riesgo de trombosis venosa profunda | Urgencias |
+| Dolor nocturno intenso, fiebre, pérdida de peso inexplicada, masa que crece | Causa no mecánica | Derivación médica |
+| Sin mejoría clara en 3 semanas de carga bien ejecutada | Diagnóstico incorrecto o lesión mayor de la estimada | Revalorar y pedir imagen |
 
 ---
 
-## 5 · Tipos A y B · Lesión muscular (BAMIC 0–2)
+## 4 · Reglas de carga y dolor (válidas para todo el protocolo)
 
-**Idea guía:** Askling mostró que los ejercicios de **lengthening** (rango largo, cadera flexionada con rodilla extendida) acortan el retorno y reducen recidivas. Silder mostró que agilidad y estabilidad de tronco funcionan igual de bien como complemento. Por tanto el programa combina ambos.
-
-**Diferencia B respecto a A:** el rango de flexión de cadera con rodilla extendida entra **una fase más tarde** y el sprint requiere más pruebas, porque las lesiones de estiramiento tardan más (Askling 2013).
-
-### Fase 1 · Protección y movilización activa (días 0–5; semana 0–1)
-| | |
-|---|---|
-| **Objetivo** | Controlar dolor y hematoma, mantener movimiento, evitar atrofia |
-| **Carga** | Sin estiramiento. Isométricos suaves a 30–40 % del esfuerzo |
-| **Ejercicios** | Marcha normalizada (con bastones si cojea). Bici sin resistencia 10–15 min. Puente isométrico a 2 piernas 5 × 20 s. Movilidad activa de cadera. Isométrico de isquios en rodilla 30°, 5 × 20 s |
-| **Evitar** | Estirar, correr, sentadilla profunda, peso muerto |
-| **Criterio de paso** | Marcha sin dolor ni cojera, dolor al palpar ≤ 3/10, isométricos sin aumentar dolor a 24 h |
-
-### Fase 2 · Carga de base e inicio de lengthening (semanas 1–3)
-Empieza sobre el día 3–5 según tolerancia **[criterio clínico; confirmar el día de inicio exacto en el artículo de Askling]**.
-
-| Bloque | Ejercicio | Dosis | Carga |
-|---|---|---|---|
-| Fuerza | Puente a 1 pierna (rodilla ~90°) | 3 × 10–12 | Peso corporal, RIR 3 |
-| Fuerza | Hip thrust bilateral | 3 × 10 | RIR 3 |
-| Fuerza | Curl femoral deslizante (2 piernas → excéntrico a 1) | 3 × 8 | Excéntrico 5 s |
-| Lengthening | **Extender** (flexión de cadera con rodilla extendida, goma o mancuerna ligera) | 3 × 8–10 | Rango de confort, subir cada 2 sesiones |
-| Lengthening | **Glider** (deslizar el pie hacia delante en suelo con apoyo contrario) | 3 × 8 | Aumento gradual de rango |
-| Control motor | Isométrico a 1 pierna en pared / rodilla 30° | 4 × 20–30 s | 50–60 % |
-| Core | Plancha lateral, dead bug | 3 × 20–30 s | |
-| Cardio | Bici, 20 min, RPE 3–4 | | |
-
-**Criterio de paso a fase 3:** dolor ≤ 2/10 caminando y subiendo escaleras, SLB ≥ 70 % del lado sano, lengthening sin dolor > 3/10 y sin aumento a 24 h.
-
-*Nota sobre nombres:* Extender, Glider y Diver son los ejercicios del L-protocol de Askling. La dosificación exacta de ese protocolo debe consultarse en el artículo original; aquí se ofrece una versión adaptada **[criterio clínico]**.
-
-### Fase 3 · Fuerza progresiva y rango largo (semanas 3–5)
-| Bloque | Ejercicio | Dosis | Carga |
-|---|---|---|---|
-| Fuerza | Peso muerto rumano (rango parcial → completo) | 4 × 6–8 | 65–75 % 1RM, RIR 2 |
-| Fuerza | Hip thrust unilateral con lastre | 3 × 8 | RIR 2 |
-| Fuerza | Curl femoral excéntrico lento (máquina/slider) | 3 × 6–8 | Excéntrico 5 s |
-| Lengthening | **Diver** (peso muerto a 1 pierna con tronco inclinado, brazos adelante) | 3 × 8 | Peso corporal → mancuerna |
-| Lengthening | Zancada en reverso con tronco inclinado | 3 × 8 | |
-| Core + agilidad | Escalera de coordinación, apoyos laterales, cambios de dirección a baja velocidad | 3 × 30 s | |
-| Running | **Trote suave en llano** si SLB ≥ 80 %, sin dolor al andar rápido: 8 × (1' trote / 1' marcha) | 3 días/sem no consecutivos | RPE 3–4 |
-
-**Criterio de paso a fase 4:** SLB ≥ 85 %, peso muerto unilateral sin dolor, trote 20 min continuo sin dolor ni reacción a 24 h.
-
-### Fase 4 · Fuerza máxima, excéntrico y carrera (semanas 5–8)
-| Bloque | Ejercicio | Dosis | Carga |
-|---|---|---|---|
-| Fuerza | Peso muerto rumano unilateral | 4 × 5–6 | 75–85 % 1RM, RIR 1–2 |
-| Fuerza | Hip thrust unilateral pesado | 4 × 5–6 | RIR 1–2 |
-| Excéntrico | **Nordic** progresivo (asistido → libre) | 3 × 4–6 | 1–2 veces/sem, **empezar aquí, no antes** |
-| Excéntrico | Slider curl a 1 pierna | 3 × 6 | |
-| Pliometría | Saltos bilaterales → unilaterales, bounds suaves | 3 × 5–8 | Calidad, no cantidad |
-| Running | Ver **tabla de progresión de sprint (sección 9)** | | |
-
-**Criterio de paso a fase 5:** fuerza ≥ 90 % (SLB y Nordic), aceleraciones al 80–90 % sin dolor ni miedo, 2 sesiones de carrera consecutivas sin reacción.
-
-### Fase 5 · Sprint y retorno al deporte (semanas 7–12 según tipo)
-Sprint progresivo al 100 %, cambios de dirección con frenada, trabajo específico de su deporte (ver sección 9). **Alta con la batería de la sección 10.** En lesión tipo B se espera la parte alta del rango (semanas 8–10).
-
----
-
-## 6 · Tipo C · Lesión intratendinosa / grado 3 / tendón libre
-
-**Por qué es distinto:** retorno más largo y **más recidiva** (Pollock 2016); si se afecta el tendón libre proximal, 73 vs 31 días con el L-protocol (Askling 2014). Se aplica la misma lógica que en la sección 5, **ralentizada y con puertas más estrictas**.
-
-| Fase | Semanas | Diferencias respecto al protocolo A/B |
+| Regla | Qué hacemos | Por qué |
 |---|---|---|
-| 1 · Protección | 0–2 | Más tiempo antes de cualquier carga activa. Isométricos desde semana 1, a 30–40 % |
-| 2 · Carga de base | 2–5 | Mismos ejercicios de fase 2, pero **el rango largo solo se introduce cuando el isométrico a 90° de rodilla es indoloro** |
-| 3 · Fuerza progresiva | 5–9 | Peso muerto y lengthening con RIR 3 primero; pasar a RIR 2 solo con 3 sesiones sin reacción |
-| 4 · Fuerza máxima | 9–13 | **Nordic no antes de la semana 9** y asistido. Sprint progresivo por escalones de 5 % |
-| 5 · Sprint y retorno | 12–16+ | Sprint al 100 % **dos semanas más tarde** que en tipo A. Repetir batería a las 2 y 4 semanas del alta |
-
-**Regla propia de este tipo [criterio clínico]:** un episodio de recidiva en esta zona obliga a repetir la fase anterior completa. **Alta con seguimiento a 6 y 12 semanas.** Si a las 8 semanas no hay avance claro: repetir imagen y valorar adjuntos (ver sección 12).
-
----
-
-## 7 · Tipo D · Tendinopatía proximal de isquiotibiales
-
-**Lógica (Goom 2016 + Cook y Purdam, modelo de continuo del tendón):** reducir la **compresión** del tendón sobre la tuberosidad isquiática, cargar de forma progresiva, y reintroducir el sprint y las cuestas al final. La evidencia de intervenciones es de calidad muy baja (Nasser 2021), por lo que la prescripción por criterios es todavía más importante.
-
-**Compresión a evitar al principio:** estirar los isquios, flexión de cadera >60–90° con carga, sentarse largo rato en superficie dura (cojín, pausas cada 30–40 min), cuestas y sprint.
-
-### Fase 1 · Calmar y activar isométricos (semanas 0–3)
-| Ejercicio | Dosis |
-|---|---|
-| Puente isométrico (rodilla 30–45°, cadera neutra) | 5 × 30–45 s, 1–3 veces/día si calma el dolor |
-| Isométrico de isquios contra pared/goma (talón, rodilla 30°) | 5 × 30 s |
-| Isométrico en máquina/goma, ángulo largo | 4 × 30 s |
-| Activación glútea + movilidad de cadera sin compresión | 2 × 10 |
-| Cardio sin dolor: bici con sillín alto, caminata | Según tolerancia |
-
-**Paso:** dolor en reposo y al sentarse ≤ 2/10, isométricos sin aumentar síntomas a 24 h, marcha normal.
-
-### Fase 2 · Fuerza isotónica de rango corto (semanas 3–8)
-| Ejercicio | Dosis → progresión |
-|---|---|
-| Puente a 2 → 1 pierna con lastre | 3 × 10–12 → 4 × 6–8 |
-| Hip thrust (barra/banda) | 3 × 10 → 4 × 6–8 |
-| Peso muerto rumano **con rango limitado** (cadera ≤ 60°) | 3 × 8–10, tempo 3-1-3 |
-| Curl femoral | 3 × 8–10, excéntrico lento |
-| Extensión de cadera en polea | 3 × 10–12 |
-| Propiocepción unipodal | 3 × 30 s |
-
-**Regla:** sube la carga **antes** que el rango. El rango de flexión de cadera solo aumenta cuando la carga previa se tolera.
-
-**Paso:** SLB ≥ 20 repeticiones, ≥ 85–90 % respecto al lado sano, peso muerto a 1 pierna sin dolor > 3/10, sentarse y caminar sin síntomas.
-
-### Fase 3 · Fuerza máxima y rango completo (semanas 8–14)
-| Ejercicio | Dosis |
-|---|---|
-| Peso muerto rumano rango completo → unilateral | 4 × 5–6, RIR 1–2 |
-| Hip thrust unilateral lastrado | 4 × 6–8 |
-| Split squat con tronco inclinado | 3 × 8 |
-| Nordic progresivo (asistido) | 3 × 4–6, 1–2 veces/sem |
-| Pliometría suave | Volumen bajo |
-
-**Paso:** fuerza ≥ 90 %, saltos sin dolor, VISA-H/PHAT con mejora clara.
-
-### Fase 4 · Carrera y sprint (semanas 12–20)
-Misma tabla de progresión que en la sección 9, **dejando las cuestas y las series de velocidad para el final**, porque son lo que más carga el tendón proximal **[criterio clínico, apoyado en Goom 2016]**.
-
-### Adjuntos
-Ondas de choque: evidencia de nivel muy bajo a favor frente a un abordaje multimodal (Nasser 2021). Si el paciente no avanza en 8–12 semanas, se puede plantear derivar para ondas de choque o valoración. **PRP:** resultados inconsistentes (Rudisill 2021; Poursalehian 2023 [10.2106/JBJS.RVW.23.00161](https://doi.org/10.2106/JBJS.RVW.23.00161)): no se recomienda como primera línea.
+| **Dolor en ejercicios de fuerza** | Se tolera hasta **3/10** en lesión muscular y hasta **4/10** en tendinopatía. Nunca dolor punzante ni sensación de "tirón" | Entrenar con umbral de dolor mejoró la fuerza y la longitud del fascículo sin retrasar la vuelta [8] **[A]**. En tendinopatía, el ensayo de referencia usó ≤4/10 [57, 58] **[A]**. El umbral exacto en lesión muscular es **[C]**: el ensayo de Hickey no lo publica en el resumen |
+| **Dolor en carrera y sprint** | **0/10.** Si duele, se baja un escalón | Consenso de Londres: 85,5 % de acuerdo [24] **[B]** |
+| **Regla de las 24 horas** | A la mañana siguiente, dolor y rigidez como el día anterior. En tendinopatía, un aumento de hasta 2/10 es aceptable | Modelo de monitorización del dolor de Silbernagel, validado en tendinopatía aquílea [66] **[A]** y aplicado en el ensayo de tendinopatía proximal [57] **[A]** |
+| **Rango de movimiento** | Se aumenta hasta que aparece molestia; si el dolor sube, se para | Así se hizo en el ensayo de Aspetar [11] **[A]** |
+| **Estiramiento al inicio** | Nada de estiramientos intensos ni de velocidades altas de estiramiento en las primeras fases | Consenso de Londres [24] **[B]** |
+| **Una sola variable cada vez** | Se sube la carga, el volumen, el rango **o** la velocidad, nunca dos a la vez | Gestión de carga general. Los picos bruscos de carrera rápida multiplican el riesgo de lesión (OR 6,4) [98] **[B/C]** |
+| **Descanso** | ≥48 h entre sesiones pesadas de isquios y ≥72 h entre sesiones de sprint | El programa de sprint con mejores adaptaciones separó las sesiones al menos 72 h [101] **[B/C]** |
+| **Cadena cinética** | Siempre se trabaja glúteo, tronco, cuádriceps y gemelo | 95 % de acuerdo en el consenso [24]. Los programas de agilidad y estabilización del tronco redujeron las recaídas frente a estiramiento con fuerza aislada [4] **[B]** |
 
 ---
 
-## 8 · Tipo E · Avulsión proximal (parcial o completa)
+## 5 · Ruta 1 · Lesión muscular aguda (semana a semana)
 
-### 8.1 Completa o parcial con retracción relevante
-**Derivar a traumatología / cirugía de cadera de forma urgente.** La reparación temprana da mejores resultados en rotura proximal (Rudisill 2021) y la **revisión** multiplica por ~8 el riesgo de nueva rotura frente a la reparación primaria (Lefèvre 2025). Este protocolo **no sustituye** al del cirujano.
+### 5.1 El esqueleto y de dónde sale
 
-### 8.2 Avulsión parcial sin indicación quirúrgica inmediata
-Se aplica la **ruta D (sección 7)** con estas diferencias **[criterio clínico]**:
-- Fase 1 más larga (4–6 semanas) y sin carga excéntrica.
-- Revisión por el cirujano a las **6–12 semanas**.
-- **Ensayo conservador de ~6 meses** antes de plantear cirugía; la literatura de series de casos aplica cirugía a los casos refractarios (Arner 2019; Rothrauff 2025).
-- Cualquier "pop" o pérdida brusca de fuerza durante la rehabilitación = interrumpir y derivar.
+El protocolo combina tres fuentes:
+- **Silder 2013** [5]: la estructura de 3 fases con criterios explícitos y las dosis publicadas completas. Es el ensayo mejor documentado.
+- **Aspetar / Vermeulen 2022** [11]: los hitos de carrera (70 % y 100 % de velocidad), probados en 90 deportistas.
+- **Askling 2013 y 2014** [1, 2]: los ejercicios en longitud larga, que son los que más acortan la vuelta.
 
-### 8.3 Postquirúrgico
-El programa lo marca el cirujano (protección con órtesis y progresión de carga por semanas). El paciente online solo se acepta con **protocolo escrito del cirujano**. El retorno al deporte en las series es de **~11 meses** (Arner 2019; Rothrauff 2025). Fase de readaptación a partir de la autorización: ruta D desde la fase 2.
+Se añaden los ejercicios de agilidad y estabilización del tronco de Sherry 2004 [4] y Silder [5], y el trabajo de sprint y aceleración de Mendiguchia [9, 100, 101].
 
----
+**Por qué esta combinación:**
+- Ningún programa ha sido claramente superior a otro de calidad similar. La revisión sistemática viva de 2023 no encuentra un programa ganador [17], y en el ensayo de Silder los dos programas activos dieron resultados parecidos [5].
+- Lo que sí está demostrado es que los ejercicios en longitud larga acortan la vuelta [1, 2, 15], que la agilidad y el tronco reducen recaídas [4, 20] y que el sprint hay que entrenarlo de forma específica [9, 100].
+- Por eso combinamos todo y no elegimos uno solo.
 
-## 9 · Progresión de carrera y sprint (común a A, B, C y D)
+### 5.2 Calendario según la gravedad
 
-Una variable cada vez. Todas las sesiones con calentamiento y activación. **No avanzar escalón si la sesión anterior produjo dolor > 3/10 o reacción a 24 h.**
+Las fases son las mismas para todos los pacientes. Lo que cambia es cuánto dura cada una. **Se avanza al cumplir el criterio de paso, no al llegar la fecha.**
 
-| Escalón | Contenido | Volumen | Criterio para pasar |
+| Fase | Leve (3A, BAMIC 1) | Moderada (3B, BAMIC 2) | Tendón libre o intratendinosa (BAMIC "c", grado 3) |
 |---|---|---|---|
-| **R1** | Trote en llano 1' / marcha 1' | × 8 | 3 sesiones sin dolor |
-| **R2** | Trote continuo | 20–30 min | Sin reacción |
-| **R3** | Progresivos 50 → 70 % de velocidad | 6 × 40–60 m | RPE ≤ 6, técnica limpia |
-| **R4** | Aceleraciones 70 → 80 % | 6 × 30–40 m | Sin molestias |
-| **R5** | Aceleraciones **cortas al 90 %** + cambios de dirección suaves | 6 × 20–30 m | SLB ≥ 90 % |
-| **R6** | Sprint al **90–95 %** + frenadas | 4–6 × 30–40 m | Sin miedo ni compensaciones |
-| **R7** | Sprint al **100 %** (vmax) y cambios de dirección al 100 % | 3–4 × 30–40 m | 2 sesiones sin reacción |
-| **R8** | Drills específicos del deporte + entrenamiento de equipo parcial | Progresivo | Alta |
+| **0 · Protección** | Días 0–2 | Días 0–2 | Días 0–5 |
+| **1 · Activación** | Días 2–5 | Semana 1 | Semanas 1–2 |
+| **2 · Fuerza y longitud** | Días 5–10 | Semanas 2–3 | Semanas 2–5 |
+| **3 · Fuerza máxima, Nordic y sprint** | Días 10–18 | Semanas 3–5 | Semanas 5–9 |
+| **4 · Vuelta al deporte** | ~2–3 semanas | ~4–6 semanas | ~8–12 semanas o más |
+| **5 · Post-alta** | 4–8 semanas | 4–8 semanas | 8–12 semanas |
 
-**Notas basadas en la evidencia**
-- Entrenar **fuerza horizontal y aceleración** (Mendiguchia 2014): trineo ligero, aceleraciones cortas y salidas, además de la carrera lanzada.
-- La fuerza y la función en clínica pueden parecer normales mientras la **curación tisular continúa** (Silder 2013): el sprint no se acorta por haber superado un test.
-- Cuestas y series de velocidad al final en tendinopatía (sección 7).
+**De dónde salen estos plazos:**
+- Medianas por tipo de Munich [28].
+- Askling: 28 días en el grupo L de fútbol; 73 días si estaba afectado el tendón libre [1, 2].
+- Atletismo británico: 34 días en lesiones 2c y 48 días en 3c [103].
+- Barcelona: 56 días si se afecta el tendón libre [30].
+- Una lesión de tipo estiramiento se sitúa una columna más a la derecha de lo que indicaría su grado [1] **[B]**.
 
----
+### FASE 0 · Protección (primeras 48 horas)
 
-## 10 · Criterios de retorno al deporte (batería de alta)
+| Qué | Dosis | Por qué |
+|---|---|---|
+| Caminar con apoyo según tolerancia (muletas solo si cojea) | Todo el día | La carga precoz es mejor que el reposo [6, 7] **[A]** |
+| Evitar estiramientos, carrera y masaje profundo | 48 h | Protección relativa; consenso de Londres sobre evitar estiramiento intenso al inicio [24] **[B]** |
+| Antiinflamatorios: **no** de rutina | — | No mejoran la recuperación. En un ensayo, las lesiones graves del grupo placebo tenían **menos** dolor el día 7 [18] **[B]** |
+| Hielo y compresión: opcionales, como alivio | 10–20 min | Se usaron en los ensayos [4, 5], pero nunca se probaron de forma aislada **[C]** |
+| Explicar al paciente qué tiene, cuánto puede tardar y qué va a hacer | Primera videollamada | Que el deportista estime bien su propio plazo se asocia a la vuelta real [37, 39] **[B]** |
 
-Cumplir **todos** (Zambaldi 2017: dominios funcional, fuerza, flexibilidad, dolor y confianza; Londres 2023):
+### FASE 1 · Activación (desde el día 2)
 
-| Dominio | Criterio |
+**Objetivo:** recuperar la marcha normal, activar el músculo sin estirarlo y mantener tronco y cardio.
+
+| Bloque | Ejercicio | Dosis | Por qué |
+|---|---|---|---|
+| Fuerza isquios | **Isométrico de isquios a 30°, 60° y 90° de rodilla**, de esfuerzo submáximo progresando hacia máximo | 10 × 10 s en cada ángulo | Dosis exacta del ensayo de Silder [5]. El déficit isométrico desaparece en unos 7 días [51]: es la primera capacidad que vuelve y se puede cargar pronto **[B]** |
+| Fuerza isquios | Deslizamiento de talón en supino | 15 repeticiones | Silder [5] **[B]** |
+| Longitud larga | **Extender de Askling**: supino, cadera flexionada a 90° sujetando el muslo, extender la rodilla de forma lenta y controlada, sin dolor | ⚠ Dosis original citada en la literatura: 3 × 12, dos veces al día [1] | Introducirlo desde el día 1 es seguro [11] **[A]**. Se usa con rango sin dolor. *Dosis pendiente de verificar en el texto completo (sección 15)* |
+| Tronco y agilidad | Desplazamiento lateral y grapevine (pasos cruzados) a velocidad sin dolor; pasos rápidos en el sitio | 5 × 30 s y 3 × 30 s | Programa PATS de Silder, fase 1 [5]: en el ensayo de Sherry, menos recaídas (7,7 % frente a 70 % al año) [4] **[B]** |
+| Tronco | Plancha frontal y lateral; puente con rodillas flexionadas | 5 × 10 s cada una; puente 10 × 5 s | Silder [5] **[B]** |
+| Equilibrio | Apoyo a una pierna, de ojos abiertos a cerrados | 4 × 20 s | Silder [5] **[B]** |
+| Cardio | Bicicleta a intensidad baja | 10–20 min | Silder [5]; en Aspetar, 5 min a una potencia en vatios del 150 % del peso corporal era criterio de paso [11] **[B]** |
+| Sentadilla | Sentadilla a dos piernas, luego a una | 3 × 10 | Aspetar, etapa 1 [11] **[B]** |
+
+**Criterio para pasar a la Fase 2 (todos):**
+- [ ] Marcha simétrica, sin cojera [5].
+- [ ] Isométrico a 90° de rodilla sin dolor y con fuerza aceptable: ≥4/5 manual en clínica, o "aguanta bien contra la mano" online [5].
+- [ ] Sentadilla a una pierna sin dolor [11].
+
+### FASE 2 · Fuerza y longitud (dosis moderada)
+
+**Objetivo:** cargar el músculo de forma dinámica, empezar el trabajo en longitud larga e introducir la carrera.
+
+| Bloque | Ejercicio | Dosis | Carga | Por qué |
+|---|---|---|---|---|
+| Rodilla | **Curl femoral en prono** (máquina o goma) | 3 × 12 | Esfuerzo moderado; quedan 3–4 repeticiones en reserva | Silder, PRES fase 2 [5] **[B]** |
+| Cadera | **Extensión de cadera en prono** | 3 × 12 | Igual | Silder [5]. La extensión de cadera es el ejercicio que más carga el bíceps femoral cabeza larga [81, 84] **[B]** |
+| Longitud larga | **Diver de Askling**: de pie sobre la pierna lesionada, inclinar el tronco hacia delante con los brazos extendidos mientras la otra pierna se eleva atrás | ⚠ Dosis original citada: 3 × 6, en días alternos [1] | Rango sin dolor | Ejercicio del protocolo L [1, 2, 15] **[A]**. *Dosis pendiente de verificar* |
+| Longitud larga | **Glider de Askling**: deslizar el pie de la pierna sana hacia atrás sobre una superficie lisa, frenando con la lesionada | ⚠ Dosis original citada: 3 × 4, cada tres días [1] | Rango progresivo | Igual **[A]**. *Dosis pendiente de verificar* |
+| Tronco y agilidad | Desplazamiento lateral y grapevine; "boxer shuffle" (pasos rápidos de boxeador) | 6 × 30 s; 4 × 30 s | Velocidad moderada | PATS fase 2 [5] **[B]** |
+| Tronco | Plancha con rotación (pausa de 5 s); puente con "walk-outs" (alejar los talones paso a paso) | 2 × 10 por lado; 3 × 10 | — | PATS [5]. El puente con walk-outs carga los isquios de forma progresiva en longitud **[B]** |
+| Control | Windmill a una pierna; zancada caminando con rotación de tronco | 4 × 8; 2 × 10 por pierna | — | PATS [5] **[B]** |
+| Carrera | **Progresión de carrera, niveles 1–6 (al 75 % de velocidad)** | Ver sección 8 | Sin dolor | Silder [5] **[B]** |
+
+**Criterio para pasar a la Fase 3 (todos):**
+- [ ] Trote hacia delante y hacia atrás simétrico [5].
+- [ ] Correr sin dolor a más del 70 % de la velocidad máxima percibida [11].
+- [ ] Fuerza de isquios sin dolor y "normal" en prono a 90° de rodilla, con la tibia neutra, en rotación interna y en rotación externa (5/5 manual) [5].
+- [ ] Extender, Diver y Glider en rango casi completo, con dolor ≤3/10 y sin empeorar a las 24 h.
+
+### FASE 3 · Fuerza máxima, Nordic y sprint
+
+**Objetivo:** fuerza pesada en longitud larga, excéntrico máximo y exposición a la velocidad máxima.
+
+| Bloque | Ejercicio | Dosis | Carga | Por qué |
+|---|---|---|---|---|
+| Rodilla, longitud larga | **Curl femoral sentado** (cadera a ~90°) | Semanas 1–2: **5 × 10 al 70 % de 1RM**, 2 días/semana. Después, 4 × 5–6 al ~80–85 % | Cerca del fallo, sin dolor >3/10 | El curl sentado hipertrofia el bíceps femoral cabeza larga más del doble que el tumbado: +14,4 % frente a +6,5 % (+20,8 % frente a +8,7 % en su parte proximal) [86] **[B]**. El paso a 4–6 repeticiones sigue la recomendación general para fuerza máxima [104] **[C]** |
+| Cadera | **Peso muerto rumano** (bilateral, luego unilateral) o **extensión de cadera a 45°** | 3–4 × 6–8, después 4 × 5 | 2–3 repeticiones en reserva | Son los ejercicios de cadera que más reclutan el bíceps femoral cabeza largo y el semimembranoso [81–83]. La extensión de cadera hipertrofia más el bíceps femoral cabeza larga que el Nordic [82] **[B]** |
+| Excéntrico | **Nordic** "solo bajada": nivel 1 2 × 5–8 → nivel 2 3 × 5–8 → nivel 3 3 × 9–12. Se sube de nivel tras 2 sesiones sin dolor; después se añade la subida | 3 días/semana en rehabilitación | Ver dosis | Dosis exacta de Silder, fase 3 [5] **[B]**. Alarga el fascículo [82] y es el ejercicio con más pruebas en prevención [91, 92]. **No antes de esta fase**: el consenso pide evitar cargas de estiramiento altas al inicio [24], y en Aspetar se introducía en la etapa 3 [11] |
+| Balístico | **"Foot catches"**: frenar la pierna como en la fase de vuelo de la carrera, en prono y de pie | 2 × 10–20; 2 × 20 | Rápido | Silder [5]. Reproduce el final del balanceo, el momento en que se lesiona el bíceps femoral **[B]** |
+| Potencia | Puente a una pierna sobre silla, de lento a rápido; windmill y zancada con mancuerna de 2–7 kg | 3 × 15; 4 × 8; 2 × 10 | — | PATS fase 3 [5] **[B]** |
+| Aceleración | **Arrastre de trineo** ligero o aceleraciones de 5–20 m | 3–4 × 10–20 m | Carga ligera al principio | Al recibir el alta, los lesionados tienen menos fuerza horizontal y potencia en la aceleración [100]. El grupo con trabajo de sprint y potencia recayó menos (1 frente a 6) [9] **[B]** |
+| Carrera | **Niveles 7–12 (al 95 %)**, después sprint al 100 % y cambios de dirección | Ver sección 8 | Sin dolor | Silder [5]; Vermeulen [11] **[B]** |
+
+**Criterio para pasar a la Fase 4 (todos):**
+- [ ] Sprint al 100 % sin dolor, en línea recta y con cambios de dirección (T-drill o similar) [11].
+- [ ] Nordic nivel 3 (o con subida) sin dolor.
+- [ ] Sin dolor a la palpación [48].
+
+### FASE 4 · Vuelta al deporte
+
+| Qué | Por qué |
 |---|---|
-| **Dolor** | Sin dolor en actividad deportiva ni a las 24 h; palpación indolora |
-| **Función** | Sprint al 100 % y cambios de dirección sin molestias; completa 2 entrenamientos grupales sin reacción |
-| **Fuerza** | SLB ≥ 90 % (**meta 95 %**); Nordic o excéntrico con asimetría ≤ 10 % **[criterio clínico]** |
-| **Flexibilidad / rango** | Elevación pasiva de pierna recta sin dolor; asimetría ≤ 10° **[criterio clínico, el consenso solo alcanzó 40 %]** |
-| **Confianza** | Escala de confianza ≥ 8/10 (PROM) |
-| **PROMs** | VISA-H o PHAT en la zona normal (tendinopatía) |
+| Entrenamiento específico de su deporte, progresivo: primero parcial, luego completo con el grupo | Los expertos valoran ante todo la capacidad funcional y de sprint [42, 43] **[B]** |
+| Exposición al **>95 % de la velocidad máxima** antes del alta | En fútbol gaélico, alcanzar velocidades >95 % se asoció a menos lesiones que quedarse en el 85 % (OR 0,12) [99] **[B]** |
+| **Batería de alta completa** (sección 11) | Consenso y factores que predicen recaída [43, 48] **[B]** |
+| **Decisión compartida** con el paciente | Consenso de Berna sobre vuelta al deporte [44] **[B]** |
 
-**Tras el alta:** dos semanas de reintegro gradual en entrenamiento de equipo, con minutos limitados el primer partido. Revisar a las 2 y 4 semanas (en tipo C, también a las 6 y 12).
+### FASE 5 · Post-alta (4–8 semanas)
 
----
-
-## 11 · Mantenimiento y prevención de recidiva
-
-- **Nordic** de por vida durante la temporada, 1–2 veces/semana, 2–3 series de 4–8 repeticiones. En el metaanálisis, los programas con Nordic **reducen casi a la mitad** la lesión de isquios (RR 0,49; van Dyk 2019).
-- Peso muerto rumano, hip thrust y sprint semanal. Mantener volumen de sprint a lo largo de la temporada.
-- Gestión de carga: evitar picos súbitos de volumen de alta velocidad.
-- Los factores de riesgo de recidiva descritos incluyen lesiones previas, asimetría, fatiga y falta de preparación para el retorno (Chavarro-Nieto 2023 [10.1080/00913847.2021.1992601](https://doi.org/10.1080/00913847.2021.1992601), revisión en rugby).
+Ver sección 12. **Por qué es una fase y no un "ya estás":**
+- Más de la mitad de las recaídas ocurren en los primeros 25 días tras volver [47].
+- Medidos en la primera semana tras la vuelta, el dolor a la palpación y los déficits de extensión activa de rodilla y de fuerza a 15° predijeron las recaídas del año siguiente [48]. **[B]**
 
 ---
 
-## 12 · Si no avanza (reglas de regresión y reevaluación)
+## 6 · Ruta 2 · Tendinopatía proximal (semana a semana)
 
-| Situación | Acción |
+### 6.1 El esqueleto y de dónde sale
+
+El esqueleto es el **protocolo de fisioterapia del ensayo de Rich 2025** [57, 58]. Es el ECA más sólido en tendinopatía proximal (n=100, seguimiento de 52 semanas), y sus dosis están publicadas completas.
+
+**Lo que hay que saber:**
+- En ese ensayo, **la fisioterapia y las ondas de choque dieron el mismo resultado**: VISA-H a 52 semanas de 73,9 frente a 74,7. Ambos grupos mejoraron de forma clínicamente relevante, de unos 50 a unos 74 puntos [57]. **[A]**
+- Antes de este ensayo, la evidencia era de calidad "muy baja" (2 ECA y 10 series de casos) [55].
+- Goom 2016 da el marco conceptual (compresión, carga progresiva), pero es una revisión clínica sin ensayos propios [54].
+
+### 6.2 Educación (desde el día 1)
+
+| Mensaje | Por qué |
 |---|---|
-| Dolor > 3/10 durante o peor a las 24 h | Bajar un escalón de carga; mantener 1 semana |
-| Dos reacciones seguidas | Volver a la fase anterior; revisar sueño, estrés, carga fuera de sesión |
-| Sin avance en 3 semanas | Repetir test; valorar causa neural, lumbar o sacroilíaca |
-| Sin mejoría a las 6–8 semanas | Imagen (eco/RM) y reevaluar diagnóstico |
-| Tendinopatía sin avance a las 12 semanas | Valorar ondas de choque o derivación |
-| "Pop", pérdida de fuerza o dolor agudo | Parar y derivar |
+| **Compresión.** El tendón proximal se comprime contra la tuberosidad isquiática cuando la cadera está muy flexionada (sentado, inclinado, estiramientos, sentadilla profunda). Al principio se reduce: cojín, pausas cada 30–40 min sentado, no estirar | Base del modelo de Goom [54] y del ensayo de Rich [57, 58] **[B]** |
+| **Dolor no es daño.** Se puede seguir activo con dolor ≤4/10 si a las 12–24 h no aumenta más de 2/10 | Monitorización del dolor [57, 66] **[A]** |
+| **Plazo realista: meses.** La fuerza simétrica puede tardar **3–6 meses** | Protocolo de Rich [58] **[B]** |
+
+### 6.3 Etapas y calendario
+
+| Etapa | Semanas orientativas | Ejercicios | Dosis | Por qué |
+|---|---|---|---|---|
+| **1 · Isométrico** | 0–2 | Puente de isquios a dos y a una pierna; curl prono o de pie contra resistencia | **5 × 30–45 s**, 90 s de descanso. Hasta 4 veces al día si alivia, o al inicio de la sesión ~3 días/semana | Rich [58] **[B]**. *El isométrico **no** tiene un efecto analgésico superior demostrado*: los estudios iniciales eran de 6–20 pacientes [63]; los posteriores no encontraron diferencia frente a los ejercicios dinámicos [64, 65]. Lo usamos como punto de entrada tolerable, no como analgésico |
+| **2 · Isotónico** | 1–12 o más | Los mismos ejercicios con movimiento | **2–3 × 10–15 → 4–5 × 6–8**, tempo 2 s subida / 3 s bajada, 3 días/semana. Dolor ≤4/10 | Rich [58] **[B]**. Objetivo: fuerza igual o mayor que el lado sano. Después, 2 días/semana de mantenimiento |
+| **3 · Cadena cinética** (en paralelo) | 1 en adelante | Gemelo a una pierna, hip thrust, abducción de cadera, cuádriceps | Resistencia: 2 × hasta 20; fuerza: 3 × 6–10. Objetivos: **22–25 elevaciones de gemelo a una pierna** y **3 × 10 hip thrust a una pierna** | Rich [58] **[B]** |
+| **4 · Compresión progresiva** | Desde ~mes 1–2, tras ≥2 semanas tolerando la etapa 2 | Peso muerto con flexión de cadera creciente, zancada, puente a una pierna en escalón | **2 × 4–6 → 3 × 6–8** | Rich [58] **[B]**. Termina cuando tolera 2–3 sesiones en el ángulo de cadera que exige su actividad |
+| **5 · Almacenamiento elástico** | Solo en deportes de sprint o salto | Split squat dinámico, gestos del deporte, pliometría | **3 × 8–20**, 2–3 días/semana. Dolor ≤2/10 | Rich [58] **[B]** |
+| **Carrera** | Cuando camina rápido sin síntomas | Ver sección 8, apartado de tendinopatía | — | Rich [58] **[B]** |
+
+**Complementos:**
+- **Ondas de choque:** son equivalentes a la fisioterapia [57]. Opción válida si el paciente prefiere un tratamiento pasivo, si la adherencia al ejercicio es mala o si no responde en 8–12 semanas. Pauta del ensayo: 4 sesiones semanales de ~2000 impulsos a la intensidad máxima tolerable [57] **[A]**.
+- **Infiltraciones de PRP o corticoides:** sin evidencia controlada a favor.
+  - PRP: sin cambio significativo en el VISA-H a las 8 semanas [61], e igual que la sangre autóloga [62].
+  - Corticoide: alivio corto; el 56 % sin mejoría pasados 3 meses [55]. **No las recomendamos** **[B]**.
+- **Cirugía:** solo tras unos **12 meses** de carga bien hecha sin éxito [55] **[C]**.
+
+**Seguimiento:** **VISA-H** cada 4 semanas. Es la única escala validada para esta lesión; un cambio de 22 puntos es clínicamente relevante [60]. La versión española no tiene aún validación psicométrica completa.
 
 ---
 
-## 13 · Plantilla semanal en Harbiz (Método Genux)
+## 7 · Ruta 3 · Avulsión proximal
 
-Los ejercicios se mantienen las **dos semanas del bloque** y solo cambia la carga. La variedad entra al cambiar de bloque.
+### 7.1 ¿Operar o no? Decisión compartida con traumatología
 
-| Día | Contenido |
+| Dato | Fuente | Nivel |
+|---|---|---|
+| En pacientes de **30–70 años** con avulsión de **≥2 tendones**, el tratamiento conservador **no fue inferior** a la cirugía en función a los 2 años: PHAT 78,5 frente a 79,9. Efectos adversos: 3 frente a 9 | Ensayo PHACT [69] | **[A]** |
+| En una cohorte con decisión compartida, misma función al año (PHAT 80 frente a 80) | [71] | **[B]** |
+| Indicaciones quirúrgicas con consenso: separación del tendón, pérdida de tensión, fragmento óseo desplazado, lesión del tendón libre con limitación que no mejora con tratamiento conservador; siempre según la demanda del paciente | Consenso de Londres, parte 2 [23] | **[B]** |
+| La regla clásica "≥2 tendones con >2 cm de retracción = cirugía" **no está validada** | Revisión de la literatura | — |
+| Si se opera, mejor de forma aguda: más reintervenciones en las reparaciones tardías (16,4 % frente a 10,8 %); el umbral óptimo fue de unos 30 días | [75] | **[B]** |
+
+**Qué hacemos nosotros:**
+- Ante la sospecha, **ecografía o resonancia y traumatología en la primera semana**.
+- Deportista joven de alta demanda con separación clara del tendón → valoración quirúrgica precoz [23].
+- Mayor de 30 años con demanda moderada → el tratamiento conservador es una opción legítima de primera línea [69].
+
+### 7.2 Tratamiento conservador (protocolo del ensayo PHACT)
+
+| Semanas | Qué se hace | Por qué |
+|---|---|---|
+| **0–3** | Carga completa sin órtesis, con pasos cortos. **Evitar sentarse mucho rato y cualquier estiramiento** (cadera flexionada con rodilla extendida). Isométricos de cuádriceps y glúteo | Protocolo PHACT [70] **[A]** |
+| **2–4** | Isométricos de isquios submáximos, con brazo de palanca corto | PHACT [70] **[A]** |
+| **4** | Ejercicios dinámicos suaves | PHACT [70] **[A]** |
+| **5–12** | Fortalecimiento progresivo de isquios (como en la Fase 2–3 de la Ruta 1, con progresión de rango más lenta) y recuperación de la movilidad | PHACT [70] **[A]**; dosis de la sección 9 **[C]** |
+| **~3 meses en adelante** | Carrera progresiva, pliometría y sprint sin dolor (sección 8) | Series de casos [73, 80] **[C]** |
+
+**Avulsión parcial:**
+- Primero tratamiento conservador.
+- Las series de casos derivan a cirugía si fracasa tras **3–6 meses** [77].
+- Si se opera, la vuelta al deporte ronda los **11 meses**, con un 91–97 % de pacientes satisfechos [77, 78] **[B]**.
+
+### 7.3 Después de la cirugía
+
+| Dato | Fuente | Nivel |
+|---|---|---|
+| **Sin órtesis y con carga completa según tolerancia** se obtuvieron resultados iguales que con 6 semanas de órtesis y carga restringida, y **menos dolor** a los 3 y 12 meses. Nuevas roturas: 2 en cada grupo | Ensayo PHARRLAP [74] | **[A]** |
+| Limitar la flexión de cadera al principio: en cadáver, la separación de la reparación aumenta de 2,4 mm a 0° de flexión a 4,2 mm a 90° | [76] | **[B]** (biomecánico) |
+| Vuelta al deporte tras reparación: 84,5 % de los pacientes, a los ~6,5 meses de media | [73] | **[B]** |
+
+**El protocolo lo marca el cirujano.** Solo aceptamos al paciente online con su **protocolo escrito**. A partir de su autorización seguimos el esquema de la sección 7.2, desde la semana en que esté.
+
+---
+
+## 8 · Progresión de carrera y sprint
+
+### 8.1 Lesión muscular (Ruta 1): progresión de Silder
+
+Es la única progresión publicada con porcentaje de velocidad y metros, procedente de un ECA [5] **[B]**.
+
+Cada repetición tiene tres tramos: **aceleración, 20 m a velocidad constante y deceleración**. La distancia de aceleración y de deceleración se va acortando: cuanto más corta, más brusco es el cambio de velocidad y más exigente para el isquio.
+
+| Nivel | Velocidad | Aceleración y deceleración | Tramo constante |
+|---|---|---|---|
+| 1 | 75 % | 40 m | 20 m |
+| 2 | 75 % | 35 m | 20 m |
+| 3 | 75 % | 25 m | 20 m |
+| 4 | 75 % | 20 m | 20 m |
+| 5 | 75 % | 15 m | 20 m |
+| 6 | 75 % | 10 m | 20 m |
+| 7–12 | **95 %** | 40 → 10 m (igual que 1–6) | 20 m |
+
+**Reglas (Silder):**
+- Cada nivel se hace **3 veces**.
+- Se pasa al siguiente si no hay dolor.
+- Como **máximo 3 niveles por sesión**.
+- La sesión siguiente empieza en el **penúltimo nivel** completado.
+
+**Después del nivel 12:**
+- Sprint al **100 %**.
+- Cambios de dirección (T-drill).
+- Aceleraciones desde parado.
+- Exposición repetida al **>95 % de la velocidad máxima** [11, 99].
+
+**Ojo con el "porcentaje de esfuerzo":** a esfuerzo percibido bajo, la velocidad real varía muchísimo entre personas [41]. Un "70 % de esfuerzo" percibido no es necesariamente un 70 % de velocidad real. **Online:** conviene cronometrar con el móvil (vídeo y tiempo en una distancia conocida) y calcular el porcentaje sobre su mejor marca **[C]**.
+
+### 8.2 Tendinopatía (Ruta 2): progresión de Rich [58] [B]
+
+1. **2 min** de carrera repartidos en intervalos de 1 min dentro de un paseo.
+2. Subir de **1 a 3 min** de carrera por salida.
+3. Al llegar a **20 min continuos**: subir primero la distancia **o** la velocidad, y por último las **cuestas**.
+4. Como máximo **2 sesiones intensas por semana**.
+
+**Por qué las cuestas y la velocidad van al final:** aumentan la flexión de cadera y la carga sobre el tendón proximal, es decir, la compresión [54, 58].
+
+---
+
+## 9 · Catálogo de ejercicios: por qué cada uno
+
+| Ejercicio | Músculo que más carga | Longitud | Fase | Evidencia |
+|---|---|---|---|---|
+| Isométrico multiángulo (30/60/90°) | Todos | Corta y media | 1 | Silder [5] |
+| Extender de Askling | Isquios en longitud larga | Larga | 1–2 | Askling [1, 2]; Vermeulen [11] |
+| Diver de Askling | Isquios en longitud larga, vía cadera | Larga | 2 | Askling [1, 2] |
+| Glider de Askling | Isquios en longitud larga, excéntrico | Larga | 2 | Askling [1, 2] |
+| Curl femoral en prono | Semitendinoso y cabeza corta del bíceps femoral | Corta | 2 | Silder [5]; Maeo [86] |
+| **Curl femoral sentado** | **Bíceps femoral cabeza larga**, semitendinoso y semimembranoso | **Larga** | 3 | Maeo: +14,4 % de volumen del bíceps femoral cabeza larga frente a +6,5 % con el curl tumbado [86] |
+| Extensión de cadera (prono o a 45°) | **Bíceps femoral cabeza larga** y semimembranoso | Media-larga | 2–3 | Bourne [81, 82]; Hegyi [84] |
+| Peso muerto rumano / piernas rígidas | Bíceps femoral cabeza larga, semitendinoso, semimembranoso, glúteo | Larga | 3 | Mendez-Villanueva [83] |
+| **Nordic** | **Semitendinoso** (más que el bíceps femoral cabeza larga) | Larga, excéntrico | 3 y mantenimiento | Bourne [81, 82]; prevención [91–93] |
+| Foot catches | Bíceps femoral en el final del balanceo | Larga, rápido | 3 | Silder [5] |
+| Puente a una pierna y walk-outs | Isquios y glúteo | Media | 1–3 | Silder [5] |
+| Trineo y aceleraciones | Fuerza horizontal (isquios y glúteo) | — | 3–5 | Mendiguchia [9, 100, 101] |
+| Plancha, windmill, zancada con rotación | Control lumbopélvico | — | 1–3 | Sherry [4]; Silder [5] |
+
+**La conclusión práctica de esta tabla:**
+- **Ningún ejercicio carga todos los isquios** [83].
+- Siempre se combina **uno de rodilla** (curl, Nordic) con **uno de cadera** (extensión de cadera, peso muerto).
+- Se prioriza la **longitud larga** (curl sentado, extensión de cadera, ejercicios de Askling).
+
+**Dosis de fuerza: de dónde sale cada cifra**
+
+| Objetivo | Dosis | Fuente |
+|---|---|---|
+| Hipertrofia en longitud larga | 5 × 10 al 70 % de 1RM, cerca del fallo, 2 días/semana. Se suma un 5 % de 1RM cuando se completan todas las series | Maeo [86] **[B]** |
+| Fuerza máxima | 3–5 series de 1–6 repeticiones (≥85 % de 1RM), 3–5 min de descanso | ACSM [104] **[C]** (no hay estudio específico en isquios lesionados) |
+| Volumen semanal | ≥10 series semanales por grupo muscular tienden a dar más hipertrofia | Schoenfeld [105] **[C]** |
+| Nordic | Mínimo **6 semanas** para adaptarse. Un volumen bajo (p. ej. 2 × 4, 1 día/semana tras 2 semanas de base) iguala al alto si se progresa la intensidad | Cuthbert [95]; Presland [94] **[B]** |
+
+---
+
+## 10 · Tests para pacientes online y en clínica
+
+| Test | Cómo | Para qué sirve | Evidencia |
+|---|---|---|---|
+| **Dolor a la palpación** | Online: autopalpación guiada por vídeo; se anota la longitud de la zona dolorosa en cm y el dolor de 0 a 10 | Pronóstico del plazo [35]; progresión diaria [41]; **predictor de recaída** si persiste al alta (OR 3,95) [48] | **[B]**, el test barato con más respaldo |
+| **Días hasta caminar sin dolor** | Preguntar | Más de 1 día → probablemente más de 3 semanas de baja [38] | **[B]** |
+| **Extensión activa de rodilla** (supino, cadera a 90°) | Grados con el inclinómetro del móvil, comparando con la otra pierna | Progresión [41]; cada grado de déficit al alta aumenta el riesgo de recaída (OR 1,13 por grado) [48] | **[B]** |
+| **Elevación pasiva de pierna recta** | Inclinómetro; ayuda de un familiar | Pronóstico [37]; se normaliza hacia los días 40–50 [51] | **[B]** |
+| **Isométrico a 90° de rodilla** | Fuerza manual en clínica; online, "aguanta contra resistencia" sin dolor | Criterio de paso de fase [5] | **[B]** |
+| **Puente a una pierna (single leg bridge)** | Máximo de repeticiones con metrónomo; anotar dolor | **Seguimiento**, no criterio: no hay un punto de corte validado para el alta [52] | **[C]** |
+| **Dinamómetro manual** (clínica) | Prono a 0/15° y supino 90/90 | Fiable entre evaluadores (CCI 0,80–0,87), pero el cambio mínimo detectable es del **15–25 %**: **no detecta una asimetría del 10 %** [53] | **[B]** |
+| **H-test de Askling, versión cualitativa** | Supino, elevar la pierna recta de forma rápida (balística) 3 veces; preguntar por inseguridad de 0 a 10 | En atletas ya "aptos" según la exploración clínica, la inseguridad media era de 52/100 [3]. Los estudios que lo usaron como criterio de alta tuvieron recaídas del 1,3–3,6 % [19] | **[B/C]**: la versión original usa electrogoniómetro; la cualitativa no está validada |
+| **Sprint cronometrado** | Vídeo lateral y tiempo en 20–30 m | Progresión de carrera y criterio de alta [11, 42] | **[B]** |
+| **VISA-H** (tendinopatía) | Cuestionario cada 4 semanas | Única escala validada; cambio clínicamente relevante = 22 puntos [60] | **[B]** |
+
+---
+
+## 11 · Criterios de alta (vuelta al deporte)
+
+Todos los criterios son obligatorios. Cada uno lleva su porqué:
+
+| Criterio | Por qué |
 |---|---|
-| Lunes | MOVILIDAD + ACTIVACIÓN → FUERZA (isquios/glúteo) → PROPIOCEPCIÓN |
-| Martes | Tren superior + bici |
-| Miércoles | MOVILIDAD + ACTIVACIÓN → FUERZA (rango largo/lengthening) → PROPIOCEPCIÓN |
-| Jueves | Tren superior + bici |
-| Viernes | Marcha/carrera según escalón R + core |
-| Sábado | Caminata |
+| [ ] **Sin dolor a la palpación** | Si persiste justo después de volver, el riesgo de recaída se multiplica casi por 4 (OR 3,95) [48] **[B]** |
+| [ ] **Extensión activa de rodilla y elevación de pierna recta similares a la otra pierna** (anotar los grados) | Cada grado de déficit aumenta el riesgo de recaída [48]. Consenso Delphi: flexibilidad similar al lado sano [43]. *No hay una cifra límite consensuada (40 % de acuerdo)* [24] |
+| [ ] **Sin dolor en los tests de fuerza** (isométrico a 15° y a 90°, curl, Nordic) | Delphi [43]. El déficit isométrico a 15° también se asoció a recaída [48] **[B]** |
+| [ ] **Sprint al 100 % sin dolor**, en línea recta y con cambios de dirección | Criterio mejor valorado por los expertos [42]; criterio del ensayo de Aspetar [11]; sin dolor según el consenso [24] **[B]** |
+| [ ] **Ha completado entrenamientos específicos de su deporte sin reacción** | Delphi [43] **[B]** |
+| [ ] **Sin inseguridad en el H-test cualitativo** y se siente preparado (≥8/10) | Inseguridad residual en atletas "aptos" [3]; preparación psicológica como criterio [43, 44] **[B/C]** |
+| [ ] **Decisión compartida** con el paciente | Consenso de Berna [44] **[B]** |
 
-**Ejercicios "QUIERO VIDEO" sugeridos** (2–3 por sesión de fuerza, nunca en movilidad ni activación): peso muerto unilateral, puente a una pierna, Diver/Extender, split squat, Nordic asistido.
-
-**Mensaje y formularios al paciente:** requieren tu confirmación antes de programarlos.
-
-⚠️ **Ejercicios.** La lista usa nombres genéricos. Antes de montarlo en Harbiz hay que cruzar cada ejercicio con el PDF "BATERÍA EJERCICIOS CARLOS CRISTÓBAL" y con la librería filtrada por *Creador > Carlos Cristóbal Mata*. Los que no tengas grabados te los señalaré para que decidas alternativa o grabación; no se sustituyen por defecto.
-
----
-
-## 14 · Cómo se lo cuentas al paciente (tono de marca)
-
-- "Tu tendón y tu músculo se recuperan cargándolos bien, no dejándolos quietos."
-- "Hasta un 3 sobre 10 durante el ejercicio y, a la mañana siguiente, igual que ayer: vamos bien."
-- "No corremos hasta que la fuerza y los tests lo dicen. Después, el sprint se entrena, no se improvisa."
-- Estimación realista desde la primera videollamada: semanas en lesión muscular leve, **meses** en tendón o rotura.
-- Sin promesas de fechas: "te acompaño en cada etapa y avanzamos por criterios".
+**Lo que NO exigimos y por qué:**
+- **Una asimetría de fuerza <10 % como requisito.**
+  - No predijo recaídas en dos cohortes [49, 50].
+  - El dinamómetro manual no tiene precisión suficiente para medir un 10 % [53].
+  - El consenso no fijó una cifra (66 % de acuerdo) [24].
+  - La medimos y la anotamos, pero no bloquea el alta.
+- **Una resonancia normalizada:** nunca se normaliza en el momento de la vuelta [5].
 
 ---
 
-## 15 · Límites de este documento
+## 12 · Después del alta: prevención de recaídas
 
-1. **No hay ensayos** que fijen series, repeticiones y porcentajes por fase. Las cifras de dosificación son **[criterio clínico]** apoyadas en el consenso de Londres y los protocolos publicados.
-2. Los **ECA de Askling** son de deportistas de élite. En paciente amateur online los plazos pueden ser más largos.
-3. La literatura de **tendinopatía proximal** y avulsión es de baja calidad (series de casos, 2 ECA).
-4. La dosificación exacta de Extender, Diver y Glider debe leerse en los artículos originales; aquí se presenta una adaptación.
-5. No he verificado en PubMed: Cook y Purdam (continuo del tendón), los ensayos de PRP de Reurink/Hamilton, Hickey (criterios vs tiempo), ni los protocolos de Mendiguchia sobre carrera progresiva. Se mencionan solo como línea de lectura, sin cifras.
-6. Online no permite palpación, ecografía ni dinamometría: los tests de campo son aproximaciones. Ante dudas, ecografía o derivación presencial en ZOI.
+| Qué | Dosis | Por qué |
+|---|---|---|
+| **Seguimiento estrecho las primeras 4 semanas** | Revisión semanal (palpación, extensión activa de rodilla, síntomas) | Más del 50 % de las recaídas ocurren en los primeros 25 días, el 79 % en el mismo sitio [47] **[B]** |
+| **Nordic de mantenimiento** | 1 sesión/semana: por ejemplo 2 × 4, o 1 serie de 4 Nordic + 6 peso muerto con piernas rígidas | El volumen bajo mantiene la fuerza y el fascículo [94, 96]. En lesionados previos, las recaídas bajaron de 45,8 a 7,1 por cada 100 jugadores por temporada [92] **[A/B]** |
+| **No dejarlo más de 2 semanas** | — | Tras 2 semanas sin entrenar, el fascículo pierde el 15–17 % de lo ganado [94]; la ganancia del excéntrico desaparece en 4 semanas [90] **[B]** |
+| **Sprint semanal** | Exposiciones repetidas al >90–95 % de la velocidad máxima | Protege frente a la falta de exposición [99]; el sprint también alarga el fascículo [101] **[B]** |
+| **Sin picos de carrera rápida** | Subir el volumen de forma progresiva | Un pico de carrera de alta velocidad por encima de lo habitual se asocia a lesión (OR 6,4) [98] **[B]** |
+| **Fuerza de cadera y rodilla en longitud larga** | 1–2 sesiones/semana | Los déficits de fuerza concéntrica y excéntrica persisten después de volver [51, 89] **[B]** |
+
+**La barrera real es la adherencia:** solo el 10,7 % de los clubes completaron el programa Nordic en un estudio [97]. Por eso pautamos dosis bajas y fáciles de cumplir.
 
 ---
 
-*Elaborado con búsqueda en PubMed (10/12/2026). Revisar y validar antes de aplicar a pacientes.*
+## 13 · Lo que NO hacemos y por qué
+
+| No hacemos | Por qué |
+|---|---|
+| **PRP** en lesión muscular aguda | No acortó la vuelta frente a placebo [12, 13] ni frente a rehabilitación intensiva [14]. El metaanálisis de 2026 encuentra un efecto muy heterogéneo (I² 94 %) y sin diferencia en recaídas (15 % frente a 16 %) [16] **[A]** |
+| **Antiinflamatorios** para "curar antes" | Sin beneficio; peor dolor el día 7 en lesiones graves [18] **[B]** |
+| **Láser** | Sin apoyo [17] **[A]** |
+| **Reposo prolongado** | Empezar a cargar antes acorta la vuelta [6, 7] **[A]** |
+| **Estiramiento intenso al inicio** | Consenso [24]. El estudio que apoya un estiramiento más intenso es de baja calidad [106] **[B]** |
+| **Esperar a que la resonancia se normalice** | No ocurre al volver [5] **[A]** |
+| **Nordic en la primera semana** | Carga de estiramiento alta, contraria al consenso [24]; en los ensayos se introduce en la fase 3 [5, 11] **[B/C]** |
+| **Basar el pronóstico solo en el grado de imagen** | Explica un 8–16 % del tiempo de vuelta [31, 32] **[B]** |
+| **Prometer fechas exactas** | No se puede predecir con precisión el primer día [35] **[B]** |
+| **Corticoides en tendinopatía** | Solo alivio corto [55] **[B]** |
+| **Órtesis obligatoria tras cirugía de avulsión** | Sin ventaja; más dolor que sin ella [74] **[A]** |
+
+---
+
+## 14 · Bibliografía
+
+*Fuente: PubMed. Cada referencia se ha comprobado con su PMID y su DOI. TC = leído en texto completo; R = solo resumen.*
+
+**Lesión muscular aguda: rehabilitación**
+1. Askling CM et al. *Br J Sports Med* 2013;47:953-9. [10.1136/bjsports-2013-092165](https://doi.org/10.1136/bjsports-2013-092165) (R)
+2. Askling CM et al. *Br J Sports Med* 2014;48:532-9. [10.1136/bjsports-2013-093214](https://doi.org/10.1136/bjsports-2013-093214) (R)
+3. Askling CM et al. H-test. *Knee Surg Sports Traumatol Arthrosc* 2010;18:1798-803. [10.1007/s00167-010-1265-3](https://doi.org/10.1007/s00167-010-1265-3) (R)
+4. Sherry MA, Best TM. *J Orthop Sports Phys Ther* 2004;34:116-25. [10.2519/jospt.2004.34.3.116](https://doi.org/10.2519/jospt.2004.34.3.116) (R)
+5. Silder A et al. *J Orthop Sports Phys Ther* 2013;43:284-99. [10.2519/jospt.2013.4452](https://doi.org/10.2519/jospt.2013.4452) (TC, apéndices con dosis)
+6. Bayer ML et al. *N Engl J Med* 2017;377:1300-1. [10.1056/NEJMc1708134](https://doi.org/10.1056/NEJMc1708134)
+7. Bayer ML et al. *Scand J Med Sci Sports* 2018;28:2579-91. [10.1111/sms.13269](https://doi.org/10.1111/sms.13269) (R)
+8. Hickey JT et al. *J Orthop Sports Phys Ther* 2020;50:91-103. [10.2519/jospt.2020.8895](https://doi.org/10.2519/jospt.2020.8895) (R)
+9. Mendiguchia J et al. *Med Sci Sports Exerc* 2017;49:1482-92. [10.1249/MSS.0000000000001241](https://doi.org/10.1249/MSS.0000000000001241) (R)
+10. Tyler TF et al. *J Sport Rehabil* 2017;26:131-40. [10.1123/jsr.2015-0099](https://doi.org/10.1123/jsr.2015-0099) (R)
+11. Vermeulen R et al. *Br J Sports Med* 2022;56:792-800. [10.1136/bjsports-2020-103405](https://doi.org/10.1136/bjsports-2020-103405) (TC)
+12. Reurink G et al. *N Engl J Med* 2014;370:2546-7. [10.1056/NEJMc1402340](https://doi.org/10.1056/NEJMc1402340)
+13. Reurink G et al. *Br J Sports Med* 2015;49:1206-12. [10.1136/bjsports-2014-094250](https://doi.org/10.1136/bjsports-2014-094250) (R)
+14. Hamilton B et al. *Br J Sports Med* 2015;49:943-50. [10.1136/bjsports-2015-094603](https://doi.org/10.1136/bjsports-2015-094603) (R)
+15. Pas HI et al. *Br J Sports Med* 2015;49:1197-205. [10.1136/bjsports-2015-094879](https://doi.org/10.1136/bjsports-2015-094879) (R)
+16. Metaanálisis de PRP. *Br J Sports Med* 2026;60:370-8. [10.1136/bjsports-2025-110683](https://doi.org/10.1136/bjsports-2025-110683) (R)
+17. Revisión sistemática viva. *Sports Med* 2023;53:615-35. [10.1007/s40279-022-01783-z](https://doi.org/10.1007/s40279-022-01783-z) (R)
+18. Reynolds JF et al. AINE. *S Afr Med J* 1995;85:517-22. PMID 7652633 (R)
+19. Hickey JT et al. *Sports Med* 2017;47:1375-87. [10.1007/s40279-016-0667-x](https://doi.org/10.1007/s40279-016-0667-x) (R)
+20. Metaanálisis. *Sports Health* 2023;15:497-511. [10.1177/19417381221118085](https://doi.org/10.1177/19417381221118085) (R)
+21. Zein MI et al. *Br J Sports Med* 2024;58:766-76. [10.1136/bjsports-2023-107878](https://doi.org/10.1136/bjsports-2023-107878) (R)
+
+**Clasificación, pronóstico y vuelta al deporte**
+
+22. Paton BM et al. London Consensus, parte 1. *Br J Sports Med* 2023;57:254-65. [10.1136/bjsports-2021-105371](https://doi.org/10.1136/bjsports-2021-105371) (R)
+23. Plastow R et al. London Consensus, parte 2. *Br J Sports Med* 2023;57:266-77. [10.1136/bjsports-2021-105383](https://doi.org/10.1136/bjsports-2021-105383) (R)
+24. Paton BM et al. London Consensus, parte 3. *Br J Sports Med* 2023;57:278-91. [10.1136/bjsports-2021-105384](https://doi.org/10.1136/bjsports-2021-105384) (R)
+25. Pollock N et al. BAMIC. *Br J Sports Med* 2014;48:1347-51. [10.1136/bjsports-2013-093302](https://doi.org/10.1136/bjsports-2013-093302) (R)
+26. Pollock N et al. *Br J Sports Med* 2016;50:305-10. [10.1136/bjsports-2015-094657](https://doi.org/10.1136/bjsports-2015-094657) (R)
+27. Mueller-Wohlfahrt HW et al. Munich. *Br J Sports Med* 2013;47:342-50. [10.1136/bjsports-2012-091448](https://doi.org/10.1136/bjsports-2012-091448) (TC)
+28. Ekstrand J et al. *Br J Sports Med* 2013;47:769-74. [10.1136/bjsports-2012-092092](https://doi.org/10.1136/bjsports-2012-092092) (TC)
+29. Valle X et al. MLG-R. *Sports Med* 2017;47:1241-53. [10.1007/s40279-016-0647-1](https://doi.org/10.1007/s40279-016-0647-1) (R)
+30. Valle X et al. *Sports Med* 2022;52:2271-82. [10.1007/s40279-022-01672-5](https://doi.org/10.1007/s40279-022-01672-5) (R)
+31. Wangensteen A et al. *Eur Radiol* 2018. [10.1007/s00330-017-5125-0](https://doi.org/10.1007/s00330-017-5125-0) (R)
+32. Tears C et al. *Phys Ther Sport* 2022. [10.1016/j.ptsp.2022.08.002](https://doi.org/10.1016/j.ptsp.2022.08.002) (R)
+33. van der Made AD et al. *Br J Sports Med* 2018;52:83-8. [10.1136/bjsports-2017-097659](https://doi.org/10.1136/bjsports-2017-097659) (R)
+34. van der Made AD et al. *Br J Sports Med* 2018;52:1261-6. [10.1136/bjsports-2017-098725](https://doi.org/10.1136/bjsports-2017-098725) (R)
+35. Wangensteen A et al. *Br J Sports Med* 2015;49:1579-87. [10.1136/bjsports-2015-094892](https://doi.org/10.1136/bjsports-2015-094892) (R)
+36. Jacobsen P et al. *Br J Sports Med* 2016;50:431-9. [10.1136/bjsports-2015-095073](https://doi.org/10.1136/bjsports-2015-095073) (R)
+37. Moen MH et al. *Br J Sports Med* 2014;48:1358-63. [10.1136/bjsports-2014-093860](https://doi.org/10.1136/bjsports-2014-093860) (R)
+38. Warren P et al. *Br J Sports Med* 2010;44:415-9. [10.1136/bjsm.2008.048181](https://doi.org/10.1136/bjsm.2008.048181) (R)
+39. Schut L et al. *Sports Med* 2017;47:1123-44. [10.1007/s40279-016-0639-1](https://doi.org/10.1007/s40279-016-0639-1) (R)
+40. Rudisill SS et al. *Orthop J Sports Med* 2021;9:23259671211053833. [10.1177/23259671211053833](https://doi.org/10.1177/23259671211053833) (TC)
+41. Whiteley R et al. *Br J Sports Med* 2018;52:303-10. [10.1136/bjsports-2017-097616](https://doi.org/10.1136/bjsports-2017-097616) (R)
+42. Zambaldi M et al. *Br J Sports Med* 2017;51:1221-6. [10.1136/bjsports-2016-097131](https://doi.org/10.1136/bjsports-2016-097131) (R)
+43. van der Horst N et al. *Br J Sports Med* 2017;51:1583-91. [10.1136/bjsports-2016-097206](https://doi.org/10.1136/bjsports-2016-097206) (R)
+44. Ardern CL et al. Consenso de Berna. *Br J Sports Med* 2016;50:853-64. [10.1136/bjsports-2016-096278](https://doi.org/10.1136/bjsports-2016-096278) (R)
+45. de Visser HM et al. *Br J Sports Med* 2012;46:124-30. [10.1136/bjsports-2011-090317](https://doi.org/10.1136/bjsports-2011-090317) (R)
+46. Green B et al. *Br J Sports Med* 2020;54:1081-8. [10.1136/bjsports-2019-100983](https://doi.org/10.1136/bjsports-2019-100983) (R)
+47. Wangensteen A et al. *Am J Sports Med* 2016;44:2112-21. [10.1177/0363546516646086](https://doi.org/10.1177/0363546516646086) (R)
+48. De Vos RJ et al. *Br J Sports Med* 2014;48:1377-84. [10.1136/bjsports-2014-093737](https://doi.org/10.1136/bjsports-2014-093737) (R)
+49. Tol JL et al. *Br J Sports Med* 2014;48:1364-9. [10.1136/bjsports-2013-093016](https://doi.org/10.1136/bjsports-2013-093016) (R)
+50. van Dyk N et al. *Med Sci Sports Exerc* 2019;51:1091-8. [10.1249/MSS.0000000000001900](https://doi.org/10.1249/MSS.0000000000001900) (R)
+51. Maniar N et al. *Br J Sports Med* 2016;50:909-20. [10.1136/bjsports-2015-095311](https://doi.org/10.1136/bjsports-2015-095311) (R)
+52. Freckleton G et al. *Br J Sports Med* 2014;48:713-7. [10.1136/bjsports-2013-092356](https://doi.org/10.1136/bjsports-2013-092356) (R)
+53. van der Made AD et al. *Clin J Sport Med* 2021;31:e271-6. [10.1097/JSM.0000000000000793](https://doi.org/10.1097/JSM.0000000000000793) (R)
+
+**Tendinopatía proximal**
+
+54. Goom TS et al. *J Orthop Sports Phys Ther* 2016;46:483-93. [10.2519/jospt.2016.5986](https://doi.org/10.2519/jospt.2016.5986) (R)
+55. Nasser AM et al. *Int J Sports Phys Ther* 2021;16:288-305. [10.26603/001c.21250](https://doi.org/10.26603/001c.21250) (TC)
+56. Cacchio A et al. Ondas de choque. *Am J Sports Med* 2011;39:146-53. [10.1177/0363546510379324](https://doi.org/10.1177/0363546510379324) (R)
+57. Rich A et al. ECA fisioterapia frente a ondas de choque. *Am J Sports Med* 2025;53:3396-407. [10.1177/03635465251391134](https://doi.org/10.1177/03635465251391134) (TC)
+58. Rich A et al. Protocolo de fisioterapia. *Int J Sports Phys Ther* 2025;20:892-910. [10.26603/001c.138308](https://doi.org/10.26603/001c.138308) (TC)
+59. Cacchio A et al. Tests clínicos. *Br J Sports Med* 2012;46:883-7. [10.1136/bjsports-2011-090325](https://doi.org/10.1136/bjsports-2011-090325) (R)
+60. Cacchio A et al. VISA-H. *Br J Sports Med* 2014. [10.1136/bjsports-2012-091552](https://doi.org/10.1136/bjsports-2012-091552) (R)
+61. Levy GM et al. PRP. *J Sci Med Sport* 2019;22:247-52. [10.1016/j.jsams.2018.08.001](https://doi.org/10.1016/j.jsams.2018.08.001) (R)
+62. Davenport KL et al. *J Ultrasound Med* 2015;34:1455-63. [10.7863/ultra.34.8.1455](https://doi.org/10.7863/ultra.34.8.1455) (R)
+63. Rio E et al. *Br J Sports Med* 2015. [10.1136/bjsports-2014-094386](https://doi.org/10.1136/bjsports-2014-094386) (R)
+64. Holden S et al. *J Sci Med Sport* 2020. [10.1016/j.jsams.2019.09.015](https://doi.org/10.1016/j.jsams.2019.09.015) (R)
+65. Challoumas D et al. *BMJ Open Sport Exerc Med* 2021. [10.1136/bmjsem-2021-001110](https://doi.org/10.1136/bmjsem-2021-001110) (R)
+66. Silbernagel KG et al. *Am J Sports Med* 2007. [10.1177/0363546506298279](https://doi.org/10.1177/0363546506298279) (R)
+67. Cook JL, Purdam CR. *Br J Sports Med* 2009;43:409-16. [10.1136/bjsm.2008.051193](https://doi.org/10.1136/bjsm.2008.051193) (R)
+68. Cook JL et al. *Br J Sports Med* 2016. [10.1136/bjsports-2015-095422](https://doi.org/10.1136/bjsports-2015-095422) (R)
+
+**Avulsión proximal**
+
+69. Pihl E et al. Ensayo PHACT. *NEJM Evid* 2024;3. [10.1056/EVIDoa2400056](https://doi.org/10.1056/EVIDoa2400056) (R)
+70. Pihl E et al. Protocolo PHACT. *BMJ Open* 2019. [10.1136/bmjopen-2019-031607](https://doi.org/10.1136/bmjopen-2019-031607) (TC)
+71. van der Made AD et al. *Br J Sports Med* 2022;56:340-8. [10.1136/bjsports-2021-104588](https://doi.org/10.1136/bjsports-2021-104588) (R)
+72. Bodendorfer BM et al. *Am J Sports Med* 2018. [10.1177/0363546517732526](https://doi.org/10.1177/0363546517732526) (R)
+73. Hillier-Smith R et al. *Bone Jt Open* 2022. [10.1302/2633-1462.35.BJO-2021-0196.R1](https://doi.org/10.1302/2633-1462.35.BJO-2021-0196.R1) (R)
+74. Ebert JR et al. Ensayo PHARRLAP. *Am J Sports Med* 2026;54:2204-12. [10.1177/03635465261452818](https://doi.org/10.1177/03635465261452818) (R)
+75. Ebert JR et al. *Knee Surg Sports Traumatol Arthrosc* 2025. [10.1002/ksa.12767](https://doi.org/10.1002/ksa.12767) (R)
+76. Harvey MA et al. *Orthop J Sports Med* 2015. [10.1177/2325967115576910](https://doi.org/10.1177/2325967115576910) (R)
+77. Arner JW et al. *Am J Sports Med* 2019;47:3436-43. [10.1177/0363546519879117](https://doi.org/10.1177/0363546519879117) (R)
+78. Rothrauff BB et al. *Am J Sports Med* 2025;53:1885-92. [10.1177/03635465251338078](https://doi.org/10.1177/03635465251338078) (R)
+79. Lefèvre N et al. *Am J Sports Med* 2025;53:2676-83. [10.1177/03635465251359550](https://doi.org/10.1177/03635465251359550) (R)
+80. Lauf K et al. *BMJ Open Sport Exerc Med* 2025. [10.1136/bmjsem-2025-002468](https://doi.org/10.1136/bmjsem-2025-002468) (TC)
+
+**Selección de ejercicios, Nordic y sprint**
+
+81. Bourne MN et al. EMG/fMRI. *Br J Sports Med* 2017;51:1021. [10.1136/bjsports-2015-095739](https://doi.org/10.1136/bjsports-2015-095739) (R)
+82. Bourne MN et al. ECA de entrenamiento. *Br J Sports Med* 2017;51:469. [10.1136/bjsports-2016-096130](https://doi.org/10.1136/bjsports-2016-096130) (R)
+83. Mendez-Villanueva A et al. *PLoS One* 2016. [10.1371/journal.pone.0161356](https://doi.org/10.1371/journal.pone.0161356) (R)
+84. Hegyi A et al. *Med Sci Sports Exerc* 2019. [10.1249/MSS.0000000000002060](https://doi.org/10.1249/MSS.0000000000002060) (R)
+85. Prince C et al. *Front Sports Act Living* 2021. [10.3389/fspor.2020.609636](https://doi.org/10.3389/fspor.2020.609636) (R)
+86. Maeo S et al. *Med Sci Sports Exerc* 2021;53:825-37. [10.1249/MSS.0000000000002523](https://doi.org/10.1249/MSS.0000000000002523) (TC)
+87. Timmins RG et al. *Br J Sports Med* 2016;50:1524. [10.1136/bjsports-2015-095362](https://doi.org/10.1136/bjsports-2015-095362) (R)
+88. Opar DA et al. *Med Sci Sports Exerc* 2015. [10.1249/MSS.0000000000000465](https://doi.org/10.1249/MSS.0000000000000465) (R)
+89. Timmins RG et al. *Med Sci Sports Exerc* 2015. [10.1249/MSS.0000000000000507](https://doi.org/10.1249/MSS.0000000000000507) (R)
+90. Timmins RG et al. *Med Sci Sports Exerc* 2016. [10.1249/MSS.0000000000000795](https://doi.org/10.1249/MSS.0000000000000795) (R)
+91. van Dyk N et al. *Br J Sports Med* 2019. [10.1136/bjsports-2018-100045](https://doi.org/10.1136/bjsports-2018-100045) (R)
+92. Petersen J et al. *Am J Sports Med* 2011. [10.1177/0363546511419277](https://doi.org/10.1177/0363546511419277) (R)
+93. van der Horst N et al. *Am J Sports Med* 2015. [10.1177/0363546515574057](https://doi.org/10.1177/0363546515574057) (R)
+94. Presland JD et al. *Scand J Med Sci Sports* 2018. [10.1111/sms.13085](https://doi.org/10.1111/sms.13085) (R)
+95. Cuthbert M et al. *Sports Med* 2020;50:83-99. [10.1007/s40279-019-01178-7](https://doi.org/10.1007/s40279-019-01178-7) (TC)
+96. Lacome M et al. *Int J Sports Physiol Perform* 2020. [10.1123/ijspp.2018-0947](https://doi.org/10.1123/ijspp.2018-0947) (R)
+97. Bahr R et al. *Br J Sports Med* 2015. [10.1136/bjsports-2015-094826](https://doi.org/10.1136/bjsports-2015-094826) (R)
+98. Duhig S et al. *Br J Sports Med* 2016. [10.1136/bjsports-2015-095679](https://doi.org/10.1136/bjsports-2015-095679) (R)
+99. Malone S et al. *J Sci Med Sport* 2017. [10.1016/j.jsams.2016.08.005](https://doi.org/10.1016/j.jsams.2016.08.005) (R)
+100. Mendiguchia J et al. *Int J Sports Med* 2014;35:690-5. [10.1055/s-0033-1363192](https://doi.org/10.1055/s-0033-1363192) (R)
+101. Mendiguchia J et al. *PLoS One* 2020. [10.1371/journal.pone.0228283](https://doi.org/10.1371/journal.pone.0228283) (TC)
+102. Macdonald B et al. *Br J Sports Med* 2019. [10.1136/bjsports-2017-098971](https://doi.org/10.1136/bjsports-2017-098971) (R)
+103. Pollock N et al. *Br J Sports Med* 2022. [10.1136/bjsports-2020-103791](https://doi.org/10.1136/bjsports-2020-103791) (R)
+104. ACSM. *Med Sci Sports Exerc* 2009. [10.1249/MSS.0b013e3181915670](https://doi.org/10.1249/MSS.0b013e3181915670) (R)
+105. Schoenfeld BJ et al. *J Sports Sci* 2017. [10.1080/02640414.2016.1210197](https://doi.org/10.1080/02640414.2016.1210197) (R)
+106. Malliaropoulos N et al. *Med Sci Sports Exerc* 2004. [10.1249/01.mss.0000126393.20025.5e](https://doi.org/10.1249/01.mss.0000126393.20025.5e) (R)
+107. Dubois B, Esculier JF. PEACE & LOVE. *Br J Sports Med* 2020. [10.1136/bjsports-2019-101253](https://doi.org/10.1136/bjsports-2019-101253)
+108. Cadellans-Arróniz A et al. *BMJ Open Sport Exerc Med* 2026. [10.1136/bmjsem-2025-003110](https://doi.org/10.1136/bmjsem-2025-003110) (R)
+
+---
+
+## 15 · Límites y puntos pendientes de verificar
+
+1. **Dosis exacta de Extender, Diver y Glider** (3 × 12 dos veces al día; 3 × 6 en días alternos; 3 × 4 cada tres días). Es la que se cita habitualmente, pero **no se ha podido leer en el texto completo** de Askling 2013: BJSM no está en PMC y bloquea el acceso automático. **Comprobarla en el PDF original (figura 1) antes de aplicarla.**
+2. **Umbral de dolor exacto del ensayo de Hickey 2020.** Se cita como 4/10, pero no aparece en el resumen.
+3. **Declaraciones concretas del consenso de Londres (parte 3)** con su porcentaje de acuerdo. Solo se han leído los rangos que da el resumen.
+4. **Goom 2016:** solo se ha leído el resumen. Las dosis de la tendinopatía proceden del ensayo de Rich, que se basa en Goom.
+5. **Población de los estudios:** casi todos los ensayos de lesión muscular son en **deportistas varones jóvenes**, muchos profesionales. En mujeres, veteranos y amateurs los plazos pueden ser distintos.
+6. **Dosis de fuerza:** no hay ensayos que comparen series, repeticiones o porcentajes en isquios lesionados. Las cifras de la fase 3 salen de estudios en personas sanas [86] y de recomendaciones generales [104], y van marcadas como **[C]**.
+7. **El Nordic como prevención de recaídas tras rehabilitación** no tiene todavía un ECA publicado (el ensayo SHARP está en marcha). La recomendación se basa en Petersen [92], que incluyó a jugadores con lesión previa.
+8. **Online no hay palpación profesional, ecografía ni dinamometría.** Los tests de la sección 10 son aproximaciones. Ante dudas, valoración presencial en ZOI.
+
+---
+
+## 16 · Aplicación en Harbiz (Método Genux)
+
+**Estructura semanal:**
+
+| Día | Ruta 1 (lesión muscular) | Ruta 2 (tendinopatía) |
+|---|---|---|
+| Lunes | MOVILIDAD + ACTIVACIÓN → FUERZA (rodilla + cadera) → PROPIOCEPCIÓN y tronco | Isométricos/isotónicos + cadena cinética |
+| Martes | Tren superior + bici | Tren superior + bici |
+| Miércoles | MOVILIDAD + ACTIVACIÓN → FUERZA (longitud larga: Askling, curl sentado) → PROPIOCEPCIÓN | Isotónicos (+ compresión desde la etapa 4) |
+| Jueves | Tren superior + bici | Tren superior + bici |
+| Viernes | **Carrera** (nivel de la sección 8) + core. En la fase 3: Nordic + foot catches | Isotónicos + **carrera** (progresión de Rich) |
+| Sábado | Caminata | Caminata |
+
+**Ajustes respecto al formato habitual:**
+- En la **Fase 1 de la Ruta 1**, los isométricos y el Extender son diarios (lunes a sábado), no solo lunes y miércoles. Silder pautaba 5 días por semana en casa [5].
+- En la **Fase 3**, el Nordic va 3 días por semana (lunes, miércoles y viernes) [5]. Después del alta, 1 día por semana [94].
+- Las dos semanas de cada bloque mantienen los mismos ejercicios y solo cambia la carga, pero **el cambio de bloque lo marca el criterio de paso**, no el calendario.
+
+**"QUIERO VIDEO" sugeridos** (2–3 por sesión de fuerza; nunca en MOVILIDAD + ACTIVACIÓN):
+- Diver.
+- Peso muerto rumano unilateral.
+- Nordic.
+- Puente a una pierna.
+- Foot catches.
+
+En todos ellos la técnica cambia la carga que recibe el isquio.
+
+**Antes de montar nada:**
+1. Cruzar cada ejercicio con el PDF "BATERÍA EJERCICIOS CARLOS CRISTÓBAL" y la librería filtrada por *Creador > Carlos Cristóbal Mata*.
+2. Los que no estén grabados (probablemente Extender, Glider, foot catches y curl sentado) se señalan para que decidas si los grabas o eliges una alternativa tuya.
+3. Mensajes y formularios al paciente: siempre con tu confirmación previa.
+
+**Cómo se lo cuentas al paciente:**
+- "Empezamos a cargar desde ya: el músculo se recupera antes trabajando que en reposo."
+- "En los ejercicios de fuerza, una molestia de hasta 3 sobre 10 es normal. Corriendo, ninguna."
+- "Te daré una estimación de plazos hoy y una más precisa dentro de una semana."
+- "Volver no es el final: el primer mes después del alta seguimos muy de cerca, porque es cuando más se recae."
+
+---
+
+*Versión 2.0 · Revisión de la literatura en PubMed, 10/12/2026 · Revisar y validar clínicamente antes de aplicar.*
